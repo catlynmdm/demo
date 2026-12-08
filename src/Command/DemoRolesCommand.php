@@ -27,9 +27,11 @@ use Symfony\Component\Console\Style\SymfonyStyle;
 #[AsCommand(name: 'app:demo:roles', description: 'Create demo roles, users and custom layouts for the Product class')]
 final class DemoRolesCommand extends Command
 {
-    private const PRODUCTS = '/Icecat/Products';
     private const CATEGORIES = '/Categories';
-    private const ASSETS = '/Icecat';
+    /** where the products and their pictures live: app:demo:install's folders by default */
+    private string $products = '/Products';
+
+    private string $assets = '/Demo';
 
     /**
      * Custom layouts: panel => fields that stay editable (true = all of them). Panels not listed
@@ -82,33 +84,33 @@ final class DemoRolesCommand extends Command
         return [
             'product-manager' => [
                 'permissions' => ['objects', 'assets', 'catlyn_workspace_access', 'catlyn_workspace_bulk_edit', 'catlyn_workspace_export', 'catlyn_workspace_reports', 'catlyn_workspace_manage_reports', 'catlyn_workspace_manage_shared_views', 'notes_events', 'workflow_details'],
-                'objects' => [self::PRODUCTS => [self::ALL_RIGHTS, null, null, null], self::CATEGORIES => [self::ALL_RIGHTS, null, null, null]],
-                'assets' => [self::ASSETS => self::ALL_RIGHTS],
+                'objects' => [$this->products => [self::ALL_RIGHTS, null, null, null], self::CATEGORIES => [self::ALL_RIGHTS, null, null, null]],
+                'assets' => [$this->assets => self::ALL_RIGHTS],
             ],
             'marketing-editor' => [
                 'permissions' => ['objects', 'assets', 'catlyn_workspace_access', 'catlyn_workspace_bulk_edit', 'catlyn_workspace_reports'],
-                'objects' => [self::PRODUCTS => [self::EDIT + ['create' => true], null, null, ['product_content']], self::CATEGORIES => [self::READ, null, null, null]],
-                'assets' => [self::ASSETS => self::EDIT + ['publish' => true, 'create' => true, 'rename' => true]], // assets save with "publish"
+                'objects' => [$this->products => [self::EDIT + ['create' => true], null, null, ['product_content']], self::CATEGORIES => [self::READ, null, null, null]],
+                'assets' => [$this->assets => self::EDIT + ['publish' => true, 'create' => true, 'rename' => true]], // assets save with "publish"
             ],
             'pricing-manager' => [
                 'permissions' => ['objects', 'assets', 'catlyn_workspace_access', 'catlyn_workspace_bulk_edit', 'catlyn_workspace_export', 'catlyn_workspace_reports'],
-                'objects' => [self::PRODUCTS => [self::EDIT + ['publish' => true], null, 'en', ['product_pricing']], self::CATEGORIES => [self::READ, null, null, null]],
-                'assets' => [self::ASSETS => self::READ],
+                'objects' => [$this->products => [self::EDIT + ['publish' => true], null, 'en', ['product_pricing']], self::CATEGORIES => [self::READ, null, null, null]],
+                'assets' => [$this->assets => self::READ],
             ],
             'translator' => [
                 'permissions' => ['objects', 'assets', 'catlyn_workspace_access'],
-                'objects' => [self::PRODUCTS => [self::EDIT, 'en,de,fr', 'de,fr', ['product_translation']]],
-                'assets' => [self::ASSETS => self::READ],
+                'objects' => [$this->products => [self::EDIT, 'en,de,fr', 'de,fr', ['product_translation']]],
+                'assets' => [$this->assets => self::READ],
             ],
             'logistics-coordinator' => [
                 'permissions' => ['objects', 'assets', 'catlyn_workspace_access', 'catlyn_workspace_export', 'catlyn_workspace_reports'],
-                'objects' => [self::PRODUCTS => [self::EDIT, null, 'en', ['product_logistics']]],
-                'assets' => [self::ASSETS => self::READ],
+                'objects' => [$this->products => [self::EDIT, null, 'en', ['product_logistics']]],
+                'assets' => [$this->assets => self::READ],
             ],
             'sales' => [
                 'permissions' => ['objects', 'assets', 'catlyn_workspace_access', 'catlyn_workspace_export', 'catlyn_workspace_reports'],
-                'objects' => [self::PRODUCTS => [self::READ, null, '', ['product_sales']], self::CATEGORIES => [self::READ, null, null, null]],
-                'assets' => [self::ASSETS => self::READ],
+                'objects' => [$this->products => [self::READ, null, '', ['product_sales']], self::CATEGORIES => [self::READ, null, null, null]],
+                'assets' => [$this->assets => self::READ],
             ],
         ];
     }
@@ -126,11 +128,15 @@ final class DemoRolesCommand extends Command
     protected function configure(): void
     {
         $this->addOption('password', null, InputOption::VALUE_REQUIRED, 'Password for the demo users', 'Catlyn-Demo-2026!');
+        $this->addOption('products', null, InputOption::VALUE_REQUIRED, 'Folder of the products (/Icecat/Products after app:icecat:import)', '/Products');
+        $this->addOption('assets', null, InputOption::VALUE_REQUIRED, 'Folder of the product pictures (/Icecat after app:icecat:import)', '/Demo');
     }
 
     protected function execute(InputInterface $input, OutputInterface $output): int
     {
         $io = new SymfonyStyle($input, $output);
+        $this->products = (string) $input->getOption('products');
+        $this->assets = (string) $input->getOption('assets');
         $class = ClassDefinition::getByName('Product');
         if (!$class) {
             $io->error('The Product class is missing.');

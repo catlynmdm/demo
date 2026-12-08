@@ -13,6 +13,11 @@ docker compose exec php vendor/bin/catlyn-install
 
 Then open the workspace at <http://localhost:8090/app> or the admin UI at <http://localhost:8090/admin>.
 
+The demo also has one user per team, all with the password `Catlyn-Demo-2026!`, to show what each
+role sees: `pm.mueller` (product manager), `content.schmidt` (marketing), `pricing.weber`
+(pricing), `translator.dubois` (translations), `logistics.fischer` (logistics) and `sales.meier`
+(sales, read only).
+
 On Linux, if your user id is not 1000, run `export CATLYN_UID=$(id -u) CATLYN_GID=$(id -g)` before
 `docker compose up`.
 
