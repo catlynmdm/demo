@@ -23,7 +23,7 @@ use Symfony\Component\EventDispatcher\EventSubscriberInterface;
 use Symfony\Component\Process\Process;
 
 /**
- * Installs the workspace, loads the demo store and adds its demo users once catlyn-install is done, so the demo
+ * Loads the demo store and adds its demo users once catlyn-install is done, so the demo
  * installs with one command like the skeleton does. Each step runs as its own process: the
  * installer's kernel is not the application's.
  */
@@ -40,9 +40,9 @@ class DemoDataSubscriber implements EventSubscriberInterface
             return;
         }
 
-        // the workspace first: the demo store writes its list and filter setup there;
-        // then the roles and users that show what each team sees
-        foreach ([['catlyn:bundle:install', 'CatlynWorkspaceBundle'], ['app:demo:install'], ['app:demo:roles']] as $command) {
+        // catlyn-install has set up the workspace by now; the demo store writes its list and filter
+        // setup there, then come the roles and users that show what each team sees
+        foreach ([['app:demo:install'], ['app:demo:roles']] as $command) {
             $process = new Process([Console::getPhpCli(), CATLYN_PROJECT_ROOT . '/bin/console', ...$command, '--no-interaction']);
             $process->setTimeout(null);
             $process->run(static fn (string $type, string $out) => print $out);
