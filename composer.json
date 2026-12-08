@@ -61,6 +61,5 @@
     "mdm",
     "dam",
     "demo"
-  ],
-  "minimum-stability": "beta"
+  ]
 }
