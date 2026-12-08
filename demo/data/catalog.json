@@ -1,0 +1,2915 @@
+{
+  "_note": "Original demo data for Catlyn. Brands, products, descriptions and EANs are fictional (EANs use the GS1 restricted-circulation range 20-29). Photos are public domain (CC0 or Public Domain Mark), see CREDITS.md.",
+  "categories": [
+    {
+      "code": "COMP",
+      "name": "Computers",
+      "children": [
+        {
+          "code": "COMP-LAPTOP",
+          "name": "Laptops",
+          "description": "Notebooks for work, study, creative projects and gaming."
+        },
+        {
+          "code": "COMP-DESKTOP",
+          "name": "Desktops",
+          "description": "Mini PCs, towers and gaming desktops."
+        },
+        {
+          "code": "COMP-MONITOR",
+          "name": "Monitors",
+          "description": "Office, gaming, creative and portable displays."
+        },
+        {
+          "code": "COMP-PARTS",
+          "name": "Components",
+          "description": "Memory, processors and motherboards."
+        }
+      ]
+    },
+    {
+      "code": "MOBILE",
+      "name": "Phones & Tablets",
+      "children": [
+        {
+          "code": "MOBILE-PHONE",
+          "name": "Smartphones",
+          "description": "Phones for every budget, from compact to foldable."
+        },
+        {
+          "code": "MOBILE-TABLET",
+          "name": "Tablets",
+          "description": "Tablets for drawing, studying and streaming."
+        },
+        {
+          "code": "MOBILE-WEAR",
+          "name": "Wearables",
+          "description": "Smartwatches and fitness trackers."
+        }
+      ]
+    },
+    {
+      "code": "PERIPH",
+      "name": "Audio & Peripherals",
+      "children": [
+        {
+          "code": "PERIPH-AUDIO",
+          "name": "Audio",
+          "description": "Headphones, earbuds, speakers and microphones."
+        },
+        {
+          "code": "PERIPH-INPUT",
+          "name": "Input & Gaming",
+          "description": "Keyboards, mice and game controllers."
+        }
+      ]
+    },
+    {
+      "code": "NET",
+      "name": "Storage & Networking",
+      "children": [
+        {
+          "code": "NET-STORAGE",
+          "name": "Storage",
+          "description": "Portable SSDs, hard drives, NAS and memory cards."
+        },
+        {
+          "code": "NET-NETWORK",
+          "name": "Networking",
+          "description": "Routers, switches and network cables."
+        }
+      ]
+    },
+    {
+      "code": "OFFICE",
+      "name": "Office & Accessories",
+      "children": [
+        {
+          "code": "OFFICE-PRINT",
+          "name": "Printers & Ink",
+          "description": "Inkjet and laser printers and supplies."
+        },
+        {
+          "code": "OFFICE-ACC",
+          "name": "Accessories",
+          "description": "Chargers, cables, hubs, webcams, bags and projectors."
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "sku": "CT-LAPT-001",
+      "ean": "2300000130256",
+      "name": "Orbis Book Air 13",
+      "brand": "Orbis",
+      "manufacturer": "Orbis Devices Inc.",
+      "countryOfOrigin": "US",
+      "category": "COMP-LAPTOP",
+      "price": "1099.00",
+      "salePrice": "823.99",
+      "vatRate": "19",
+      "shortDescription": "Orbis Book Air 13: 13.6\" 2.5K display, fanless design, 1.2 kg.",
+      "description": "<p>Orbis Book Air 13: 13.6\" 2.5K display, fanless design, 1.2 kg.</p><ul><li>13.6\" 2.5K display</li><li>Fanless design, 1.2 kg</li><li>Up to 18 h battery</li></ul>",
+      "tags": [
+        "Laptops",
+        "Sale"
+      ],
+      "colors": [
+        "silver",
+        "grey",
+        "gold"
+      ],
+      "images": [
+        "photos/6a5acde4.jpg",
+        "photos/d7ba3906.jpg",
+        "photos/bbc01b31.jpg"
+      ],
+      "launchDaysAgo": 529,
+      "variants": [
+        {
+          "sku": "CT-LAPT-001-01",
+          "color": "silver",
+          "size": "256 GB",
+          "price": "1099.00",
+          "salePrice": "933.99"
+        },
+        {
+          "sku": "CT-LAPT-001-02",
+          "color": "silver",
+          "size": "512 GB",
+          "price": "1299.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-LAPT-001-03",
+          "color": "grey",
+          "size": "256 GB",
+          "price": "1099.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-LAPT-001-04",
+          "color": "grey",
+          "size": "512 GB",
+          "price": "1299.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-LAPT-001-05",
+          "color": "gold",
+          "size": "256 GB",
+          "price": "1099.00",
+          "salePrice": "988.99"
+        },
+        {
+          "sku": "CT-LAPT-001-06",
+          "color": "gold",
+          "size": "512 GB",
+          "price": "1299.00",
+          "salePrice": "973.99"
+        }
+      ]
+    },
+    {
+      "sku": "CT-LAPT-002",
+      "ean": "2100000209750",
+      "name": "Orbis Book Air 15",
+      "brand": "Orbis",
+      "manufacturer": "Orbis Devices Inc.",
+      "countryOfOrigin": "US",
+      "category": "COMP-LAPTOP",
+      "price": "1349.00",
+      "salePrice": "1145.99",
+      "vatRate": "19",
+      "shortDescription": "Orbis Book Air 15: 15.3\" 2.8K display, six-speaker sound.",
+      "description": "<p>Orbis Book Air 15: 15.3\" 2.8K display, six-speaker sound.</p><ul><li>15.3\" 2.8K display</li><li>Six-speaker sound</li><li>Up to 18 h battery</li></ul>",
+      "tags": [
+        "Laptops",
+        "Sale"
+      ],
+      "colors": [
+        "silver",
+        "grey"
+      ],
+      "images": [
+        "photos/d7ba3906.jpg",
+        "photos/6a5acde4.jpg",
+        "photos/bbc01b31.jpg"
+      ],
+      "launchDaysAgo": 41,
+      "variants": [
+        {
+          "sku": "CT-LAPT-002-01",
+          "color": "silver",
+          "size": null,
+          "price": "1349.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-LAPT-002-02",
+          "color": "grey",
+          "size": null,
+          "price": "1349.00",
+          "salePrice": null
+        }
+      ]
+    },
+    {
+      "sku": "CT-LAPT-003",
+      "ean": "2300000385052",
+      "name": "Orbis Book Pro 14",
+      "brand": "Orbis",
+      "manufacturer": "Orbis Devices Inc.",
+      "countryOfOrigin": "US",
+      "category": "COMP-LAPTOP",
+      "price": "1999.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Orbis Book Pro 14: 14.2\" mini-LED display, 18 GB unified memory.",
+      "description": "<p>Orbis Book Pro 14: 14.2\" mini-LED display, 18 GB unified memory.</p><ul><li>14.2\" mini-LED display</li><li>18 GB unified memory</li><li>Three Thunderbolt ports</li></ul>",
+      "tags": [
+        "Laptops"
+      ],
+      "colors": [
+        "silver",
+        "grey"
+      ],
+      "images": [
+        "photos/bbc01b31.jpg",
+        "photos/6a5acde4.jpg",
+        "photos/d7ba3906.jpg"
+      ],
+      "launchDaysAgo": 244,
+      "variants": [
+        {
+          "sku": "CT-LAPT-003-01",
+          "color": "silver",
+          "size": "512 GB",
+          "price": "1999.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-LAPT-003-02",
+          "color": "silver",
+          "size": "1 TB",
+          "price": "2249.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-LAPT-003-03",
+          "color": "grey",
+          "size": "512 GB",
+          "price": "1999.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-LAPT-003-04",
+          "color": "grey",
+          "size": "1 TB",
+          "price": "2249.00",
+          "salePrice": null
+        }
+      ]
+    },
+    {
+      "sku": "CT-LAPT-004",
+      "ean": "2400000466642",
+      "name": "Orbis Book Pro 16",
+      "brand": "Orbis",
+      "manufacturer": "Orbis Devices Inc.",
+      "countryOfOrigin": "US",
+      "category": "COMP-LAPTOP",
+      "price": "2699.00",
+      "salePrice": "2023.99",
+      "vatRate": "19",
+      "shortDescription": "Orbis Book Pro 16: 16.2\" mini-LED display, 36 GB unified memory.",
+      "description": "<p>Orbis Book Pro 16: 16.2\" mini-LED display, 36 GB unified memory.</p><ul><li>16.2\" mini-LED display</li><li>36 GB unified memory</li><li>1 TB SSD</li></ul>",
+      "tags": [
+        "Laptops",
+        "Sale",
+        "New",
+        "Bestseller"
+      ],
+      "colors": [],
+      "images": [
+        "photos/f9646990.jpg",
+        "photos/6a5acde4.jpg",
+        "photos/d7ba3906.jpg"
+      ],
+      "launchDaysAgo": 569
+    },
+    {
+      "sku": "CT-LAPT-005",
+      "ean": "2300000584035",
+      "name": "Vexor ProBook 14 G5",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "COMP-LAPTOP",
+      "price": "1149.00",
+      "salePrice": "1033.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor ProBook 14 G5: 14\" anti-glare display, fingerprint reader.",
+      "description": "<p>Vexor ProBook 14 G5: 14\" anti-glare display, fingerprint reader.</p><ul><li>14\" anti-glare display</li><li>Fingerprint reader</li><li>Spill-resistant keyboard</li></ul>",
+      "tags": [
+        "Laptops",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/cb9f56f2.jpg",
+        "photos/6a5acde4.jpg",
+        "photos/d7ba3906.jpg"
+      ],
+      "launchDaysAgo": 300
+    },
+    {
+      "sku": "CT-LAPT-006",
+      "ean": "2100000647668",
+      "name": "Vexor ProBook 16 G5",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "COMP-LAPTOP",
+      "price": "1299.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Vexor ProBook 16 G5: 16\" anti-glare display, numeric keypad.",
+      "description": "<p>Vexor ProBook 16 G5: 16\" anti-glare display, numeric keypad.</p><ul><li>16\" anti-glare display</li><li>Numeric keypad</li><li>Docking via USB-C</li></ul>",
+      "tags": [
+        "Laptops",
+        "Bestseller"
+      ],
+      "colors": [],
+      "images": [
+        "photos/26d497fd.jpg",
+        "photos/6a5acde4.jpg",
+        "photos/d7ba3906.jpg"
+      ],
+      "launchDaysAgo": 400
+    },
+    {
+      "sku": "CT-LAPT-007",
+      "ean": "2300000734362",
+      "name": "Vexor Creator 15 OLED",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "COMP-LAPTOP",
+      "price": "1799.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Vexor Creator 15 OLED: 15.6\" OLED, 100 % DCI-P3, dedicated graphics.",
+      "description": "<p>Vexor Creator 15 OLED: 15.6\" OLED, 100 % DCI-P3, dedicated graphics.</p><ul><li>15.6\" OLED, 100 % DCI-P3</li><li>Dedicated graphics</li><li>Factory colour calibrated</li></ul>",
+      "tags": [
+        "Laptops",
+        "New"
+      ],
+      "colors": [],
+      "images": [
+        "photos/a9ebab3f.jpg",
+        "photos/6a5acde4.jpg",
+        "photos/d7ba3906.jpg"
+      ],
+      "launchDaysAgo": 58
+    },
+    {
+      "sku": "CT-LAPT-008",
+      "ean": "2300000844207",
+      "name": "Vexor Creator 17",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "COMP-LAPTOP",
+      "price": "2199.00",
+      "salePrice": "1648.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor Creator 17: 17.3\" 4K display, 64 GB RAM.",
+      "description": "<p>Vexor Creator 17: 17.3\" 4K display, 64 GB RAM.</p><ul><li>17.3\" 4K display</li><li>64 GB RAM</li><li>2 TB SSD</li></ul>",
+      "tags": [
+        "Laptops",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/bb4f1b4d.jpg",
+        "photos/6a5acde4.jpg",
+        "photos/d7ba3906.jpg"
+      ],
+      "launchDaysAgo": 349
+    },
+    {
+      "sku": "CT-LAPT-009",
+      "ean": "2100000922055",
+      "name": "Vexor Flex 14 2-in-1",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "COMP-LAPTOP",
+      "price": "999.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Vexor Flex 14 2-in-1: 360° hinge, pen included.",
+      "description": "<p>Vexor Flex 14 2-in-1: 360° hinge, pen included.</p><ul><li>360° hinge</li><li>Pen included</li><li>14\" touch display</li></ul>",
+      "tags": [
+        "Laptops"
+      ],
+      "colors": [],
+      "images": [
+        "photos/edab1103.jpg",
+        "photos/6a5acde4.jpg",
+        "photos/d7ba3906.jpg"
+      ],
+      "launchDaysAgo": 257
+    },
+    {
+      "sku": "CT-LAPT-010",
+      "ean": "2200001091634",
+      "name": "Arcwave Studybook 11",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "COMP-LAPTOP",
+      "price": "299.00",
+      "salePrice": "268.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Studybook 11: 11.6\" display, rugged, drop tested.",
+      "description": "<p>Arcwave Studybook 11: 11.6\" display, rugged, drop tested.</p><ul><li>11.6\" display</li><li>Rugged, drop tested</li><li>Up to 12 h battery</li></ul>",
+      "tags": [
+        "Laptops",
+        "Sale",
+        "New"
+      ],
+      "colors": [],
+      "images": [
+        "photos/6a5acde4.jpg",
+        "photos/d7ba3906.jpg",
+        "photos/bbc01b31.jpg"
+      ],
+      "launchDaysAgo": 197
+    },
+    {
+      "sku": "CT-LAPT-011",
+      "ean": "2600001162875",
+      "name": "Arcwave Studybook 12 Flip",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "COMP-LAPTOP",
+      "price": "379.00",
+      "salePrice": "321.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Studybook 12 Flip: 12\" touch display, folds into a tablet.",
+      "description": "<p>Arcwave Studybook 12 Flip: 12\" touch display, folds into a tablet.</p><ul><li>12\" touch display</li><li>Folds into a tablet</li><li>Spill-resistant keyboard</li></ul>",
+      "tags": [
+        "Laptops",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/d7ba3906.jpg",
+        "photos/6a5acde4.jpg",
+        "photos/bbc01b31.jpg"
+      ],
+      "launchDaysAgo": 124
+    },
+    {
+      "sku": "CT-LAPT-012",
+      "ean": "2900001249836",
+      "name": "Brightline Blaze 15 Gaming",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "COMP-LAPTOP",
+      "price": "1499.00",
+      "salePrice": "1273.99",
+      "vatRate": "19",
+      "shortDescription": "Brightline Blaze 15 Gaming: 15.6\" 165 Hz display, RTX-class graphics.",
+      "description": "<p>Brightline Blaze 15 Gaming: 15.6\" 165 Hz display, RTX-class graphics.</p><ul><li>15.6\" 165 Hz display</li><li>RTX-class graphics</li><li>Per-key RGB keyboard</li></ul>",
+      "tags": [
+        "Laptops",
+        "Sale",
+        "New"
+      ],
+      "colors": [],
+      "images": [
+        "photos/bbc01b31.jpg",
+        "photos/6a5acde4.jpg",
+        "photos/d7ba3906.jpg"
+      ],
+      "launchDaysAgo": 25
+    },
+    {
+      "sku": "CT-LAPT-013",
+      "ean": "2900001316439",
+      "name": "Brightline Blaze 17 Gaming",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "COMP-LAPTOP",
+      "price": "1899.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Brightline Blaze 17 Gaming: 17.3\" 240 Hz display, vapour-chamber cooling.",
+      "description": "<p>Brightline Blaze 17 Gaming: 17.3\" 240 Hz display, vapour-chamber cooling.</p><ul><li>17.3\" 240 Hz display</li><li>Vapour-chamber cooling</li><li>2.5 Gb Ethernet</li></ul>",
+      "tags": [
+        "Laptops"
+      ],
+      "colors": [],
+      "images": [
+        "photos/f9646990.jpg",
+        "photos/6a5acde4.jpg",
+        "photos/d7ba3906.jpg"
+      ],
+      "launchDaysAgo": 48
+    },
+    {
+      "sku": "CT-LAPT-014",
+      "ean": "2900001453899",
+      "name": "Brightline Slim 14",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "COMP-LAPTOP",
+      "price": "849.00",
+      "salePrice": "720.99",
+      "vatRate": "19",
+      "shortDescription": "Brightline Slim 14: 14\" 2.2K display, 1.3 kg aluminium body.",
+      "description": "<p>Brightline Slim 14: 14\" 2.2K display, 1.3 kg aluminium body.</p><ul><li>14\" 2.2K display</li><li>1.3 kg aluminium body</li><li>Wi-Fi 6E</li></ul>",
+      "tags": [
+        "Laptops",
+        "Sale",
+        "Bestseller"
+      ],
+      "colors": [],
+      "images": [
+        "photos/cb9f56f2.jpg",
+        "photos/6a5acde4.jpg",
+        "photos/d7ba3906.jpg"
+      ],
+      "launchDaysAgo": 308
+    },
+    {
+      "sku": "CT-DESK-015",
+      "ean": "2300001502540",
+      "name": "Vexor Mini PC M5",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "COMP-DESKTOP",
+      "price": "549.00",
+      "salePrice": "493.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor Mini PC M5: Fits behind a monitor, wi-Fi 6E.",
+      "description": "<p>Vexor Mini PC M5: Fits behind a monitor, wi-Fi 6E.</p><ul><li>Fits behind a monitor</li><li>Wi-Fi 6E</li><li>Four USB-C ports</li></ul>",
+      "tags": [
+        "Desktops",
+        "Sale",
+        "New"
+      ],
+      "colors": [],
+      "images": [
+        "photos/b97a7c9f.jpg",
+        "photos/5078f9ae.jpg",
+        "photos/643a3abe.jpg"
+      ],
+      "launchDaysAgo": 620
+    },
+    {
+      "sku": "CT-DESK-016",
+      "ean": "2900001622233",
+      "name": "Vexor Tower T7 Workstation",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "COMP-DESKTOP",
+      "price": "2499.00",
+      "salePrice": "1873.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor Tower T7 Workstation: ECC memory, room for two graphics cards.",
+      "description": "<p>Vexor Tower T7 Workstation: ECC memory, room for two graphics cards.</p><ul><li>ECC memory</li><li>Room for two graphics cards</li><li>Tool-less chassis</li></ul>",
+      "tags": [
+        "Desktops",
+        "Sale",
+        "New"
+      ],
+      "colors": [],
+      "images": [
+        "photos/5078f9ae.jpg",
+        "photos/b97a7c9f.jpg",
+        "photos/643a3abe.jpg"
+      ],
+      "launchDaysAgo": 400
+    },
+    {
+      "sku": "CT-DESK-017",
+      "ean": "2900001740876",
+      "name": "Orbis Studio Desktop",
+      "brand": "Orbis",
+      "manufacturer": "Orbis Devices Inc.",
+      "countryOfOrigin": "US",
+      "category": "COMP-DESKTOP",
+      "price": "1999.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Orbis Studio Desktop: Compact aluminium enclosure, 64 GB unified memory.",
+      "description": "<p>Orbis Studio Desktop: Compact aluminium enclosure, 64 GB unified memory.</p><ul><li>Compact aluminium enclosure</li><li>64 GB unified memory</li><li>Ten ports on front and back</li></ul>",
+      "tags": [
+        "Desktops",
+        "New"
+      ],
+      "colors": [],
+      "images": [
+        "photos/643a3abe.jpg",
+        "photos/b97a7c9f.jpg",
+        "photos/5078f9ae.jpg"
+      ],
+      "launchDaysAgo": 199
+    },
+    {
+      "sku": "CT-DESK-018",
+      "ean": "2600001879056",
+      "name": "Brightline Rig X Gaming Desktop",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "COMP-DESKTOP",
+      "price": "2299.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Brightline Rig X Gaming Desktop: Liquid-cooled processor, tempered glass side panel.",
+      "description": "<p>Brightline Rig X Gaming Desktop: Liquid-cooled processor, tempered glass side panel.</p><ul><li>Liquid-cooled processor</li><li>Tempered glass side panel</li><li>850 W Gold power supply</li></ul>",
+      "tags": [
+        "Desktops"
+      ],
+      "colors": [],
+      "images": [
+        "photos/9e2e6bbc.jpg",
+        "photos/b97a7c9f.jpg",
+        "photos/5078f9ae.jpg"
+      ],
+      "launchDaysAgo": 623
+    },
+    {
+      "sku": "CT-DESK-019",
+      "ean": "2800001941801",
+      "name": "Brightline Rig S Gaming Desktop",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "COMP-DESKTOP",
+      "price": "1299.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Brightline Rig S Gaming Desktop: Air-cooled, quiet, 1 TB NVMe SSD.",
+      "description": "<p>Brightline Rig S Gaming Desktop: Air-cooled, quiet, 1 TB NVMe SSD.</p><ul><li>Air-cooled, quiet</li><li>1 TB NVMe SSD</li><li>Upgradeable to 128 GB RAM</li></ul>",
+      "tags": [
+        "Desktops",
+        "New",
+        "Bestseller"
+      ],
+      "colors": [],
+      "images": [
+        "photos/b97a7c9f.jpg",
+        "photos/5078f9ae.jpg",
+        "photos/643a3abe.jpg"
+      ],
+      "launchDaysAgo": 249
+    },
+    {
+      "sku": "CT-DESK-020",
+      "ean": "2900002080445",
+      "name": "Arcwave Cube Home PC",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "COMP-DESKTOP",
+      "price": "449.00",
+      "salePrice": "335.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Cube Home PC: Silent fanless design, dual 4K output.",
+      "description": "<p>Arcwave Cube Home PC: Silent fanless design, dual 4K output.</p><ul><li>Silent fanless design</li><li>Dual 4K output</li><li>Ideal for home office</li></ul>",
+      "tags": [
+        "Desktops",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/5078f9ae.jpg",
+        "photos/b97a7c9f.jpg",
+        "photos/643a3abe.jpg"
+      ],
+      "launchDaysAgo": 305
+    },
+    {
+      "sku": "CT-MONI-021",
+      "ean": "2900002112146",
+      "name": "Vexor View 24 FHD",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "COMP-MONITOR",
+      "price": "149.00",
+      "salePrice": "133.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor View 24 FHD: 24\" IPS, 1920 × 1080, 75 Hz.",
+      "description": "<p>Vexor View 24 FHD: 24\" IPS, 1920 × 1080, 75 Hz.</p><ul><li>24\" IPS, 1920 × 1080</li><li>75 Hz</li><li>Height-adjustable stand</li></ul>",
+      "tags": [
+        "Monitors",
+        "Sale",
+        "New"
+      ],
+      "colors": [],
+      "images": [
+        "photos/5fe661e2.jpg",
+        "photos/a0b64f74.jpg",
+        "photos/3eee477d.jpg"
+      ],
+      "launchDaysAgo": 291
+    },
+    {
+      "sku": "CT-MONI-022",
+      "ean": "2100002244100",
+      "name": "Vexor View 27 QHD",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "COMP-MONITOR",
+      "price": "259.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Vexor View 27 QHD: 27\" IPS, 2560 × 1440, USB-C with 65 W charging.",
+      "description": "<p>Vexor View 27 QHD: 27\" IPS, 2560 × 1440, USB-C with 65 W charging.</p><ul><li>27\" IPS, 2560 × 1440</li><li>USB-C with 65 W charging</li><li>Low blue light</li></ul>",
+      "tags": [
+        "Monitors"
+      ],
+      "colors": [],
+      "images": [
+        "photos/a0b64f74.jpg",
+        "photos/5fe661e2.jpg",
+        "photos/3eee477d.jpg"
+      ],
+      "launchDaysAgo": 426
+    },
+    {
+      "sku": "CT-MONI-023",
+      "ean": "2800002393746",
+      "name": "Vexor View 32 4K",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "COMP-MONITOR",
+      "price": "449.00",
+      "salePrice": "403.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor View 32 4K: 32\" IPS, 3840 × 2160, HDR 400.",
+      "description": "<p>Vexor View 32 4K: 32\" IPS, 3840 × 2160, HDR 400.</p><ul><li>32\" IPS, 3840 × 2160</li><li>HDR 400</li><li>Built-in KVM switch</li></ul>",
+      "tags": [
+        "Monitors",
+        "Sale",
+        "New"
+      ],
+      "colors": [],
+      "images": [
+        "photos/3eee477d.jpg",
+        "photos/5fe661e2.jpg",
+        "photos/a0b64f74.jpg"
+      ],
+      "launchDaysAgo": 139
+    },
+    {
+      "sku": "CT-MONI-024",
+      "ean": "2500002485518",
+      "name": "Brightline Blaze 27 165 Hz",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "COMP-MONITOR",
+      "price": "329.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Brightline Blaze 27 165 Hz: 27\" QHD, 165 Hz, 1 ms response time.",
+      "description": "<p>Brightline Blaze 27 165 Hz: 27\" QHD, 165 Hz, 1 ms response time.</p><ul><li>27\" QHD, 165 Hz</li><li>1 ms response time</li><li>Adaptive sync</li></ul>",
+      "tags": [
+        "Monitors",
+        "New"
+      ],
+      "colors": [],
+      "images": [
+        "photos/146a31e7.jpg",
+        "photos/5fe661e2.jpg",
+        "photos/a0b64f74.jpg"
+      ],
+      "launchDaysAgo": 603
+    },
+    {
+      "sku": "CT-MONI-025",
+      "ean": "2500002551084",
+      "name": "Brightline Blaze 32 Curved",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "COMP-MONITOR",
+      "price": "399.00",
+      "salePrice": "358.99",
+      "vatRate": "19",
+      "shortDescription": "Brightline Blaze 32 Curved: 32\" 1500R curve, 144 Hz.",
+      "description": "<p>Brightline Blaze 32 Curved: 32\" 1500R curve, 144 Hz.</p><ul><li>32\" 1500R curve</li><li>144 Hz</li><li>Ambient light strip</li></ul>",
+      "tags": [
+        "Monitors",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/5fe661e2.jpg",
+        "photos/a0b64f74.jpg",
+        "photos/3eee477d.jpg"
+      ],
+      "launchDaysAgo": 39
+    },
+    {
+      "sku": "CT-MONI-026",
+      "ean": "2400002652241",
+      "name": "Orbis Studio Display 27 5K",
+      "brand": "Orbis",
+      "manufacturer": "Orbis Devices Inc.",
+      "countryOfOrigin": "US",
+      "category": "COMP-MONITOR",
+      "price": "1599.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Orbis Studio Display 27 5K: 27\" 5K Retina-class panel, 600 nits.",
+      "description": "<p>Orbis Studio Display 27 5K: 27\" 5K Retina-class panel, 600 nits.</p><ul><li>27\" 5K Retina-class panel</li><li>600 nits</li><li>12 MP camera and speakers</li></ul>",
+      "tags": [
+        "Monitors"
+      ],
+      "colors": [],
+      "images": [
+        "photos/a0b64f74.jpg",
+        "photos/5fe661e2.jpg",
+        "photos/3eee477d.jpg"
+      ],
+      "launchDaysAgo": 144
+    },
+    {
+      "sku": "CT-MONI-027",
+      "ean": "2000002721222",
+      "name": "Arcwave Panorama 34 Ultrawide",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "COMP-MONITOR",
+      "price": "599.00",
+      "salePrice": "538.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Panorama 34 Ultrawide: 34\" 3440 × 1440, 21:9 ultrawide.",
+      "description": "<p>Arcwave Panorama 34 Ultrawide: 34\" 3440 × 1440, 21:9 ultrawide.</p><ul><li>34\" 3440 × 1440</li><li>21:9 ultrawide</li><li>Picture-by-picture</li></ul>",
+      "tags": [
+        "Monitors",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/3eee477d.jpg",
+        "photos/5fe661e2.jpg",
+        "photos/a0b64f74.jpg"
+      ],
+      "launchDaysAgo": 354
+    },
+    {
+      "sku": "CT-MONI-028",
+      "ean": "2600002804958",
+      "name": "Vexor Portable 16 USB-C",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "COMP-MONITOR",
+      "price": "199.00",
+      "salePrice": "148.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor Portable 16 USB-C: 15.6\" FHD, single USB-C cable.",
+      "description": "<p>Vexor Portable 16 USB-C: 15.6\" FHD, single USB-C cable.</p><ul><li>15.6\" FHD</li><li>Single USB-C cable</li><li>Folding cover stand</li></ul>",
+      "tags": [
+        "Monitors",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/146a31e7.jpg",
+        "photos/5fe661e2.jpg",
+        "photos/a0b64f74.jpg"
+      ],
+      "launchDaysAgo": 516
+    },
+    {
+      "sku": "CT-PART-029",
+      "ean": "2100002913143",
+      "name": "Brightline DDR5 32 GB Kit (2 × 16 GB)",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "COMP-PARTS",
+      "price": "119.00",
+      "salePrice": "88.99",
+      "vatRate": "19",
+      "shortDescription": "Brightline DDR5 32 GB Kit (2 × 16 GB): 6000 MT/s, CL30.",
+      "description": "<p>Brightline DDR5 32 GB Kit (2 × 16 GB): 6000 MT/s, CL30.</p><ul><li>6000 MT/s</li><li>CL30</li><li>Heat spreader</li></ul>",
+      "tags": [
+        "Components",
+        "Sale",
+        "Bestseller"
+      ],
+      "colors": [],
+      "images": [
+        "photos/e5c2e039.jpg",
+        "photos/e164cac1.jpg",
+        "photos/4cc2dc9a.jpg"
+      ],
+      "launchDaysAgo": 97
+    },
+    {
+      "sku": "CT-PART-030",
+      "ean": "2600003095188",
+      "name": "Brightline DDR5 16 GB",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "COMP-PARTS",
+      "price": "59.00",
+      "salePrice": "46.99",
+      "vatRate": "19",
+      "shortDescription": "Brightline DDR5 16 GB: 5600 MT/s, on-die ECC.",
+      "description": "<p>Brightline DDR5 16 GB: 5600 MT/s, on-die ECC.</p><ul><li>5600 MT/s</li><li>On-die ECC</li><li>Lifetime warranty</li></ul>",
+      "tags": [
+        "Components",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/e164cac1.jpg",
+        "photos/e5c2e039.jpg",
+        "photos/4cc2dc9a.jpg"
+      ],
+      "launchDaysAgo": 473
+    },
+    {
+      "sku": "CT-PART-031",
+      "ean": "2400003198519",
+      "name": "Brightline DDR4 16 GB SO-DIMM",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "COMP-PARTS",
+      "price": "39.00",
+      "salePrice": "34.99",
+      "vatRate": "19",
+      "shortDescription": "Brightline DDR4 16 GB SO-DIMM: 3200 MT/s, for laptops and mini PCs.",
+      "description": "<p>Brightline DDR4 16 GB SO-DIMM: 3200 MT/s, for laptops and mini PCs.</p><ul><li>3200 MT/s</li><li>For laptops and mini PCs</li><li>1.2 V</li></ul>",
+      "tags": [
+        "Components",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/4cc2dc9a.jpg",
+        "photos/e5c2e039.jpg",
+        "photos/e164cac1.jpg"
+      ],
+      "launchDaysAgo": 94
+    },
+    {
+      "sku": "CT-PART-032",
+      "ean": "2900003279671",
+      "name": "Vexor Core V7 Processor",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "COMP-PARTS",
+      "price": "329.00",
+      "salePrice": "278.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor Core V7 Processor: 12 cores, 20 threads, up to 5.4 GHz.",
+      "description": "<p>Vexor Core V7 Processor: 12 cores, 20 threads, up to 5.4 GHz.</p><ul><li>12 cores, 20 threads</li><li>Up to 5.4 GHz</li><li>Integrated graphics</li></ul>",
+      "tags": [
+        "Components",
+        "Sale",
+        "Bestseller"
+      ],
+      "colors": [],
+      "images": [
+        "photos/12bdfa63.jpg",
+        "photos/a6abdb34.jpg"
+      ],
+      "launchDaysAgo": 266
+    },
+    {
+      "sku": "CT-PART-033",
+      "ean": "2300003384939",
+      "name": "Vexor Core V9 Processor",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "COMP-PARTS",
+      "price": "549.00",
+      "salePrice": "438.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor Core V9 Processor: 24 cores, 32 threads, up to 6.0 GHz.",
+      "description": "<p>Vexor Core V9 Processor: 24 cores, 32 threads, up to 6.0 GHz.</p><ul><li>24 cores, 32 threads</li><li>Up to 6.0 GHz</li><li>Unlocked for overclocking</li></ul>",
+      "tags": [
+        "Components",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/a6abdb34.jpg",
+        "photos/12bdfa63.jpg"
+      ],
+      "launchDaysAgo": 178
+    },
+    {
+      "sku": "CT-PART-034",
+      "ean": "2300003453567",
+      "name": "Brightline B7 Motherboard",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "COMP-PARTS",
+      "price": "149.00",
+      "salePrice": "118.99",
+      "vatRate": "19",
+      "shortDescription": "Brightline B7 Motherboard: Micro-ATX, DDR5 support.",
+      "description": "<p>Brightline B7 Motherboard: Micro-ATX, DDR5 support.</p><ul><li>Micro-ATX</li><li>DDR5 support</li><li>2.5 Gb LAN</li></ul>",
+      "tags": [
+        "Components",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/0e19a44b.jpg",
+        "photos/f035bc7f.jpg",
+        "photos/62d87739.jpg"
+      ],
+      "launchDaysAgo": 419
+    },
+    {
+      "sku": "CT-PART-035",
+      "ean": "2300003535096",
+      "name": "Brightline Z9 Motherboard",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "COMP-PARTS",
+      "price": "299.00",
+      "salePrice": "253.99",
+      "vatRate": "19",
+      "shortDescription": "Brightline Z9 Motherboard: ATX, PCIe 5.0 slot.",
+      "description": "<p>Brightline Z9 Motherboard: ATX, PCIe 5.0 slot.</p><ul><li>ATX</li><li>PCIe 5.0 slot</li><li>Wi-Fi 7</li></ul>",
+      "tags": [
+        "Components",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/f035bc7f.jpg",
+        "photos/0e19a44b.jpg",
+        "photos/62d87739.jpg"
+      ],
+      "launchDaysAgo": 398
+    },
+    {
+      "sku": "CT-PART-036",
+      "ean": "2200003681345",
+      "name": "Brightline X6 Motherboard",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "COMP-PARTS",
+      "price": "249.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Brightline X6 Motherboard: ATX, four M.2 slots.",
+      "description": "<p>Brightline X6 Motherboard: ATX, four M.2 slots.</p><ul><li>ATX</li><li>Four M.2 slots</li><li>USB4</li></ul>",
+      "tags": [
+        "Components"
+      ],
+      "colors": [],
+      "images": [
+        "photos/62d87739.jpg",
+        "photos/0e19a44b.jpg",
+        "photos/f035bc7f.jpg"
+      ],
+      "launchDaysAgo": 364
+    },
+    {
+      "sku": "CT-PHON-037",
+      "ean": "2400003727719",
+      "name": "Vexor Nova 12 5G",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "MOBILE-PHONE",
+      "price": "799.00",
+      "salePrice": "718.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor Nova 12 5G: 6.4\" 120 Hz OLED, 50 MP triple camera.",
+      "description": "<p>Vexor Nova 12 5G: 6.4\" 120 Hz OLED, 50 MP triple camera.</p><ul><li>6.4\" 120 Hz OLED</li><li>50 MP triple camera</li><li>45 W fast charging</li></ul>",
+      "tags": [
+        "Smartphones",
+        "Sale"
+      ],
+      "colors": [
+        "black",
+        "white",
+        "purple",
+        "blue"
+      ],
+      "images": [
+        "photos/a908f670.jpg",
+        "photos/51f4c86e.jpg",
+        "photos/9e365c4a.jpg"
+      ],
+      "launchDaysAgo": 120,
+      "variants": [
+        {
+          "sku": "CT-PHON-037-01",
+          "color": "black",
+          "size": "128 GB",
+          "price": "799.00",
+          "salePrice": "638.99"
+        },
+        {
+          "sku": "CT-PHON-037-02",
+          "color": "black",
+          "size": "256 GB",
+          "price": "899.00",
+          "salePrice": "673.99"
+        },
+        {
+          "sku": "CT-PHON-037-03",
+          "color": "black",
+          "size": "512 GB",
+          "price": "999.00",
+          "salePrice": "748.99"
+        },
+        {
+          "sku": "CT-PHON-037-04",
+          "color": "white",
+          "size": "128 GB",
+          "price": "799.00",
+          "salePrice": "598.99"
+        },
+        {
+          "sku": "CT-PHON-037-05",
+          "color": "white",
+          "size": "256 GB",
+          "price": "899.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-PHON-037-06",
+          "color": "white",
+          "size": "512 GB",
+          "price": "999.00",
+          "salePrice": "798.99"
+        },
+        {
+          "sku": "CT-PHON-037-07",
+          "color": "purple",
+          "size": "128 GB",
+          "price": "799.00",
+          "salePrice": "718.99"
+        },
+        {
+          "sku": "CT-PHON-037-08",
+          "color": "purple",
+          "size": "256 GB",
+          "price": "899.00",
+          "salePrice": "718.99"
+        },
+        {
+          "sku": "CT-PHON-037-09",
+          "color": "purple",
+          "size": "512 GB",
+          "price": "999.00",
+          "salePrice": "798.99"
+        },
+        {
+          "sku": "CT-PHON-037-10",
+          "color": "blue",
+          "size": "128 GB",
+          "price": "799.00",
+          "salePrice": "718.99"
+        },
+        {
+          "sku": "CT-PHON-037-11",
+          "color": "blue",
+          "size": "256 GB",
+          "price": "899.00",
+          "salePrice": "673.99"
+        },
+        {
+          "sku": "CT-PHON-037-12",
+          "color": "blue",
+          "size": "512 GB",
+          "price": "999.00",
+          "salePrice": "898.99"
+        }
+      ]
+    },
+    {
+      "sku": "CT-PHON-038",
+      "ean": "2000003818891",
+      "name": "Vexor Nova 12 Lite",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "MOBILE-PHONE",
+      "price": "429.00",
+      "salePrice": "342.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor Nova 12 Lite: 6.6\" 90 Hz display, 48 MP dual camera.",
+      "description": "<p>Vexor Nova 12 Lite: 6.6\" 90 Hz display, 48 MP dual camera.</p><ul><li>6.6\" 90 Hz display</li><li>48 MP dual camera</li><li>Two-day battery</li></ul>",
+      "tags": [
+        "Smartphones",
+        "Sale",
+        "Bestseller"
+      ],
+      "colors": [],
+      "images": [
+        "photos/51f4c86e.jpg",
+        "photos/a908f670.jpg",
+        "photos/9e365c4a.jpg"
+      ],
+      "launchDaysAgo": 462
+    },
+    {
+      "sku": "CT-PHON-039",
+      "ean": "2500003912778",
+      "name": "Orbis One X",
+      "brand": "Orbis",
+      "manufacturer": "Orbis Devices Inc.",
+      "countryOfOrigin": "US",
+      "category": "MOBILE-PHONE",
+      "price": "1099.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Orbis One X: 6.7\" LTPO display, titanium frame.",
+      "description": "<p>Orbis One X: 6.7\" LTPO display, titanium frame.</p><ul><li>6.7\" LTPO display</li><li>Titanium frame</li><li>5x optical zoom</li></ul>",
+      "tags": [
+        "Smartphones"
+      ],
+      "colors": [
+        "black",
+        "silver",
+        "blue"
+      ],
+      "images": [
+        "photos/9e365c4a.jpg",
+        "photos/a908f670.jpg",
+        "photos/51f4c86e.jpg"
+      ],
+      "launchDaysAgo": 207,
+      "variants": [
+        {
+          "sku": "CT-PHON-039-01",
+          "color": "black",
+          "size": null,
+          "price": "1099.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-PHON-039-02",
+          "color": "silver",
+          "size": null,
+          "price": "1099.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-PHON-039-03",
+          "color": "blue",
+          "size": null,
+          "price": "1099.00",
+          "salePrice": null
+        }
+      ]
+    },
+    {
+      "sku": "CT-PHON-040",
+      "ean": "2000004077365",
+      "name": "Orbis One Mini",
+      "brand": "Orbis",
+      "manufacturer": "Orbis Devices Inc.",
+      "countryOfOrigin": "US",
+      "category": "MOBILE-PHONE",
+      "price": "699.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Orbis One Mini: 5.4\" compact display, IP68.",
+      "description": "<p>Orbis One Mini: 5.4\" compact display, IP68.</p><ul><li>5.4\" compact display</li><li>IP68</li><li>Face unlock</li></ul>",
+      "tags": [
+        "Smartphones"
+      ],
+      "colors": [],
+      "images": [
+        "photos/8bb34bbc.jpg",
+        "photos/a908f670.jpg",
+        "photos/51f4c86e.jpg"
+      ],
+      "launchDaysAgo": 552
+    },
+    {
+      "sku": "CT-PHON-041",
+      "ean": "2800004185264",
+      "name": "Arcwave Pulse 5G",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "MOBILE-PHONE",
+      "price": "349.00",
+      "salePrice": "295.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Pulse 5G: Stereo speakers, 3.5 mm headphone jack.",
+      "description": "<p>Arcwave Pulse 5G: Stereo speakers, 3.5 mm headphone jack.</p><ul><li>Stereo speakers</li><li>3.5 mm headphone jack</li><li>Expandable storage</li></ul>",
+      "tags": [
+        "Smartphones",
+        "Sale"
+      ],
+      "colors": [
+        "pink",
+        "black"
+      ],
+      "images": [
+        "photos/846f2091.jpg",
+        "photos/a908f670.jpg",
+        "photos/51f4c86e.jpg"
+      ],
+      "launchDaysAgo": 517,
+      "variants": [
+        {
+          "sku": "CT-PHON-041-01",
+          "color": "pink",
+          "size": null,
+          "price": "349.00",
+          "salePrice": "295.99"
+        },
+        {
+          "sku": "CT-PHON-041-02",
+          "color": "black",
+          "size": null,
+          "price": "349.00",
+          "salePrice": "295.99"
+        }
+      ]
+    },
+    {
+      "sku": "CT-PHON-042",
+      "ean": "2200004273815",
+      "name": "Vexor Fold Flip",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "MOBILE-PHONE",
+      "price": "1199.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Vexor Fold Flip: 6.9\" foldable display, 3.4\" cover screen.",
+      "description": "<p>Vexor Fold Flip: 6.9\" foldable display, 3.4\" cover screen.</p><ul><li>6.9\" foldable display</li><li>3.4\" cover screen</li><li>Tested to 200,000 folds</li></ul>",
+      "tags": [
+        "Smartphones"
+      ],
+      "colors": [],
+      "images": [
+        "photos/ad657496.jpg",
+        "photos/a908f670.jpg",
+        "photos/51f4c86e.jpg"
+      ],
+      "launchDaysAgo": 469
+    },
+    {
+      "sku": "CT-TABL-043",
+      "ean": "2800004393195",
+      "name": "Orbis Slate 11",
+      "brand": "Orbis",
+      "manufacturer": "Orbis Devices Inc.",
+      "countryOfOrigin": "US",
+      "category": "MOBILE-TABLET",
+      "price": "599.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Orbis Slate 11: 11\" display, all-day battery.",
+      "description": "<p>Orbis Slate 11: 11\" display, all-day battery.</p><ul><li>11\" display</li><li>All-day battery</li><li>Works with Orbis Pen</li></ul>",
+      "tags": [
+        "Tablets",
+        "Bestseller"
+      ],
+      "colors": [
+        "silver",
+        "grey"
+      ],
+      "images": [
+        "photos/7c93df6c.jpg",
+        "photos/e5f46076.jpg"
+      ],
+      "launchDaysAgo": 673,
+      "variants": [
+        {
+          "sku": "CT-TABL-043-01",
+          "color": "silver",
+          "size": null,
+          "price": "599.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-TABL-043-02",
+          "color": "grey",
+          "size": null,
+          "price": "599.00",
+          "salePrice": null
+        }
+      ]
+    },
+    {
+      "sku": "CT-TABL-044",
+      "ean": "2300004416219",
+      "name": "Orbis Slate 13 Pro",
+      "brand": "Orbis",
+      "manufacturer": "Orbis Devices Inc.",
+      "countryOfOrigin": "US",
+      "category": "MOBILE-TABLET",
+      "price": "1149.00",
+      "salePrice": "918.99",
+      "vatRate": "19",
+      "shortDescription": "Orbis Slate 13 Pro: 13\" mini-LED display, desktop-class chip.",
+      "description": "<p>Orbis Slate 13 Pro: 13\" mini-LED display, desktop-class chip.</p><ul><li>13\" mini-LED display</li><li>Desktop-class chip</li><li>Thunderbolt port</li></ul>",
+      "tags": [
+        "Tablets",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/e5f46076.jpg",
+        "photos/7c93df6c.jpg"
+      ],
+      "launchDaysAgo": 662
+    },
+    {
+      "sku": "CT-TABL-045",
+      "ean": "2100004550766",
+      "name": "Vexor Canvas 10",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "MOBILE-TABLET",
+      "price": "279.00",
+      "salePrice": "250.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor Canvas 10: 10.4\" display, stylus included.",
+      "description": "<p>Vexor Canvas 10: 10.4\" display, stylus included.</p><ul><li>10.4\" display</li><li>Stylus included</li><li>Expandable storage</li></ul>",
+      "tags": [
+        "Tablets",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/7c93df6c.jpg",
+        "photos/e5f46076.jpg"
+      ],
+      "launchDaysAgo": 554
+    },
+    {
+      "sku": "CT-TABL-046",
+      "ean": "2000004657093",
+      "name": "Arcwave Tab 8 Kids",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "MOBILE-TABLET",
+      "price": "149.00",
+      "salePrice": "118.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Tab 8 Kids: Shock-proof case, parental controls.",
+      "description": "<p>Arcwave Tab 8 Kids: Shock-proof case, parental controls.</p><ul><li>Shock-proof case</li><li>Parental controls</li><li>Ad-free kids profile</li></ul>",
+      "tags": [
+        "Tablets",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/e5f46076.jpg",
+        "photos/7c93df6c.jpg"
+      ],
+      "launchDaysAgo": 521
+    },
+    {
+      "sku": "CT-WEAR-047",
+      "ean": "2400004779861",
+      "name": "Orbis Watch Series 4 Aluminium",
+      "brand": "Orbis",
+      "manufacturer": "Orbis Devices Inc.",
+      "countryOfOrigin": "US",
+      "category": "MOBILE-WEAR",
+      "price": "429.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Orbis Watch Series 4 Aluminium: Always-on display, ECG and heart rate.",
+      "description": "<p>Orbis Watch Series 4 Aluminium: Always-on display, ECG and heart rate.</p><ul><li>Always-on display</li><li>ECG and heart rate</li><li>Sport loop band</li></ul>",
+      "tags": [
+        "Wearables"
+      ],
+      "colors": [
+        "blue",
+        "black"
+      ],
+      "images": [
+        "photos/d8cddf61.jpg",
+        "photos/4943ff5d.jpg",
+        "photos/b981d8c6.jpg"
+      ],
+      "launchDaysAgo": 34,
+      "variants": [
+        {
+          "sku": "CT-WEAR-047-01",
+          "color": "blue",
+          "size": null,
+          "price": "429.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-WEAR-047-02",
+          "color": "black",
+          "size": null,
+          "price": "429.00",
+          "salePrice": null
+        }
+      ]
+    },
+    {
+      "sku": "CT-WEAR-048",
+      "ean": "2000004828325",
+      "name": "Orbis Watch Ultra Titanium",
+      "brand": "Orbis",
+      "manufacturer": "Orbis Devices Inc.",
+      "countryOfOrigin": "US",
+      "category": "MOBILE-WEAR",
+      "price": "899.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Orbis Watch Ultra Titanium: 49 mm titanium case, dual-frequency GPS.",
+      "description": "<p>Orbis Watch Ultra Titanium: 49 mm titanium case, dual-frequency GPS.</p><ul><li>49 mm titanium case</li><li>Dual-frequency GPS</li><li>36 h battery</li></ul>",
+      "tags": [
+        "Wearables"
+      ],
+      "colors": [],
+      "images": [
+        "photos/4943ff5d.jpg",
+        "photos/d8cddf61.jpg",
+        "photos/b981d8c6.jpg"
+      ],
+      "launchDaysAgo": 550
+    },
+    {
+      "sku": "CT-WEAR-049",
+      "ean": "2200004984629",
+      "name": "Vexor Fit Band 3",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "MOBILE-WEAR",
+      "price": "59.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Vexor Fit Band 3: Sleep tracking, 14-day battery.",
+      "description": "<p>Vexor Fit Band 3: Sleep tracking, 14-day battery.</p><ul><li>Sleep tracking</li><li>14-day battery</li><li>50 m water resistant</li></ul>",
+      "tags": [
+        "Wearables",
+        "Bestseller"
+      ],
+      "colors": [],
+      "images": [
+        "photos/b981d8c6.jpg",
+        "photos/d8cddf61.jpg",
+        "photos/4943ff5d.jpg"
+      ],
+      "launchDaysAgo": 535
+    },
+    {
+      "sku": "CT-WEAR-050",
+      "ean": "2100005036276",
+      "name": "Arcwave Kids Watch",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "MOBILE-WEAR",
+      "price": "89.00",
+      "salePrice": "65.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Kids Watch: GPS locator, calls to trusted contacts.",
+      "description": "<p>Arcwave Kids Watch: GPS locator, calls to trusted contacts.</p><ul><li>GPS locator</li><li>Calls to trusted contacts</li><li>School mode</li></ul>",
+      "tags": [
+        "Wearables",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/2309d288.jpg",
+        "photos/d8cddf61.jpg",
+        "photos/4943ff5d.jpg"
+      ],
+      "launchDaysAgo": 454
+    },
+    {
+      "sku": "CT-AUDI-051",
+      "ean": "2200005185650",
+      "name": "Arcwave Studio Max",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "PERIPH-AUDIO",
+      "price": "549.00",
+      "salePrice": "438.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Studio Max: Adaptive noise cancelling, spatial audio.",
+      "description": "<p>Arcwave Studio Max: Adaptive noise cancelling, spatial audio.</p><ul><li>Adaptive noise cancelling</li><li>Spatial audio</li><li>20 h battery</li></ul>",
+      "tags": [
+        "Audio",
+        "Sale"
+      ],
+      "colors": [
+        "white",
+        "red",
+        "green",
+        "blue"
+      ],
+      "images": [
+        "photos/15738182.jpg",
+        "photos/a8452734.jpg"
+      ],
+      "launchDaysAgo": 531,
+      "variants": [
+        {
+          "sku": "CT-AUDI-051-01",
+          "color": "white",
+          "size": null,
+          "price": "549.00",
+          "salePrice": "438.99"
+        },
+        {
+          "sku": "CT-AUDI-051-02",
+          "color": "red",
+          "size": null,
+          "price": "549.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-AUDI-051-03",
+          "color": "green",
+          "size": null,
+          "price": "549.00",
+          "salePrice": "465.99"
+        },
+        {
+          "sku": "CT-AUDI-051-04",
+          "color": "blue",
+          "size": null,
+          "price": "549.00",
+          "salePrice": null
+        }
+      ]
+    },
+    {
+      "sku": "CT-AUDI-052",
+      "ean": "2700005232922",
+      "name": "Arcwave Office Headset Duo",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "PERIPH-AUDIO",
+      "price": "129.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Arcwave Office Headset Duo: Noise-cancelling boom mic, certified for video calls.",
+      "description": "<p>Arcwave Office Headset Duo: Noise-cancelling boom mic, certified for video calls.</p><ul><li>Noise-cancelling boom mic</li><li>Certified for video calls</li><li>USB-C and USB-A</li></ul>",
+      "tags": [
+        "Audio"
+      ],
+      "colors": [],
+      "images": [
+        "photos/a8452734.jpg",
+        "photos/15738182.jpg"
+      ],
+      "launchDaysAgo": 425
+    },
+    {
+      "sku": "CT-AUDI-053",
+      "ean": "2000005384547",
+      "name": "Arcwave Buds Pro 2",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "PERIPH-AUDIO",
+      "price": "229.00",
+      "salePrice": "205.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Buds Pro 2: Active noise cancelling, wireless charging case.",
+      "description": "<p>Arcwave Buds Pro 2: Active noise cancelling, wireless charging case.</p><ul><li>Active noise cancelling</li><li>Wireless charging case</li><li>IPX4</li></ul>",
+      "tags": [
+        "Audio",
+        "Sale",
+        "Bestseller"
+      ],
+      "colors": [],
+      "images": [
+        "photos/d9d3b8d6.jpg",
+        "photos/c23a607c.jpg"
+      ],
+      "launchDaysAgo": 415
+    },
+    {
+      "sku": "CT-AUDI-054",
+      "ean": "2100005488266",
+      "name": "Vexor USB-C Earphones",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "PERIPH-AUDIO",
+      "price": "19.00",
+      "salePrice": "16.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor USB-C Earphones: USB-C connector, in-line remote and mic.",
+      "description": "<p>Vexor USB-C Earphones: USB-C connector, in-line remote and mic.</p><ul><li>USB-C connector</li><li>In-line remote and mic</li><li>Three tip sizes</li></ul>",
+      "tags": [
+        "Audio",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/c23a607c.jpg",
+        "photos/d9d3b8d6.jpg"
+      ],
+      "launchDaysAgo": 474
+    },
+    {
+      "sku": "CT-AUDI-055",
+      "ean": "2200005555651",
+      "name": "Arcwave Boom Go",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "PERIPH-AUDIO",
+      "price": "99.00",
+      "salePrice": "73.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Boom Go: 360° sound, floats in water.",
+      "description": "<p>Arcwave Boom Go: 360° sound, floats in water.</p><ul><li>360° sound</li><li>Floats in water</li><li>12 h battery</li></ul>",
+      "tags": [
+        "Audio",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/b4d594cf.jpg",
+        "photos/7c294bbf.jpg",
+        "photos/de7fbe4a.jpg"
+      ],
+      "launchDaysAgo": 449
+    },
+    {
+      "sku": "CT-AUDI-056",
+      "ean": "2600005604814",
+      "name": "Orbis Sound Bar 5.1",
+      "brand": "Orbis",
+      "manufacturer": "Orbis Devices Inc.",
+      "countryOfOrigin": "US",
+      "category": "PERIPH-AUDIO",
+      "price": "449.00",
+      "salePrice": "335.99",
+      "vatRate": "19",
+      "shortDescription": "Orbis Sound Bar 5.1: Dolby Atmos, wireless subwoofer.",
+      "description": "<p>Orbis Sound Bar 5.1: Dolby Atmos, wireless subwoofer.</p><ul><li>Dolby Atmos</li><li>Wireless subwoofer</li><li>HDMI eARC</li></ul>",
+      "tags": [
+        "Audio",
+        "Sale",
+        "Bestseller"
+      ],
+      "colors": [],
+      "images": [
+        "photos/7c294bbf.jpg",
+        "photos/b4d594cf.jpg",
+        "photos/de7fbe4a.jpg"
+      ],
+      "launchDaysAgo": 271
+    },
+    {
+      "sku": "CT-AUDI-057",
+      "ean": "2300005725488",
+      "name": "Brightline Desk Speakers 2.0",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "PERIPH-AUDIO",
+      "price": "89.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Brightline Desk Speakers 2.0: Bluetooth and USB audio, headphone output.",
+      "description": "<p>Brightline Desk Speakers 2.0: Bluetooth and USB audio, headphone output.</p><ul><li>Bluetooth and USB audio</li><li>Headphone output</li><li>Wood-finish cabinets</li></ul>",
+      "tags": [
+        "Audio",
+        "Bestseller"
+      ],
+      "colors": [],
+      "images": [
+        "photos/de7fbe4a.jpg",
+        "photos/b4d594cf.jpg",
+        "photos/7c294bbf.jpg"
+      ],
+      "launchDaysAgo": 237
+    },
+    {
+      "sku": "CT-AUDI-058",
+      "ean": "2300005881726",
+      "name": "Arcwave Podcast Mic USB",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "PERIPH-AUDIO",
+      "price": "129.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Arcwave Podcast Mic USB: Cardioid pattern, zero-latency monitoring.",
+      "description": "<p>Arcwave Podcast Mic USB: Cardioid pattern, zero-latency monitoring.</p><ul><li>Cardioid pattern</li><li>Zero-latency monitoring</li><li>Desk stand included</li></ul>",
+      "tags": [
+        "Audio"
+      ],
+      "colors": [],
+      "images": [
+        "photos/49feb891.jpg",
+        "photos/8d742484.jpg"
+      ],
+      "launchDaysAgo": 112
+    },
+    {
+      "sku": "CT-AUDI-059",
+      "ean": "2300005986896",
+      "name": "Arcwave Stage Mic Dynamic",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "PERIPH-AUDIO",
+      "price": "79.00",
+      "salePrice": "70.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Stage Mic Dynamic: Dynamic capsule, XLR output.",
+      "description": "<p>Arcwave Stage Mic Dynamic: Dynamic capsule, XLR output.</p><ul><li>Dynamic capsule</li><li>XLR output</li><li>Rugged metal grille</li></ul>",
+      "tags": [
+        "Audio",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/8d742484.jpg",
+        "photos/49feb891.jpg"
+      ],
+      "launchDaysAgo": 452
+    },
+    {
+      "sku": "CT-INPU-060",
+      "ean": "2900006026166",
+      "name": "Arcwave Glide G2 Wired Mouse",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "PERIPH-INPUT",
+      "price": "39.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Arcwave Glide G2 Wired Mouse: 8,000 DPI sensor, six programmable buttons.",
+      "description": "<p>Arcwave Glide G2 Wired Mouse: 8,000 DPI sensor, six programmable buttons.</p><ul><li>8,000 DPI sensor</li><li>Six programmable buttons</li><li>RGB lighting</li></ul>",
+      "tags": [
+        "Input & Gaming"
+      ],
+      "colors": [
+        "black",
+        "blue",
+        "white",
+        "lavender"
+      ],
+      "images": [
+        "photos/83842eab.jpg",
+        "photos/a32a379a.jpg"
+      ],
+      "launchDaysAgo": 556,
+      "variants": [
+        {
+          "sku": "CT-INPU-060-01",
+          "color": "black",
+          "size": null,
+          "price": "39.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-INPU-060-02",
+          "color": "blue",
+          "size": null,
+          "price": "39.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-INPU-060-03",
+          "color": "white",
+          "size": null,
+          "price": "39.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-INPU-060-04",
+          "color": "lavender",
+          "size": null,
+          "price": "39.00",
+          "salePrice": null
+        }
+      ]
+    },
+    {
+      "sku": "CT-INPU-061",
+      "ean": "2800006135410",
+      "name": "Arcwave Glide Wireless Mouse",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "PERIPH-INPUT",
+      "price": "59.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Arcwave Glide Wireless Mouse: Silent clicks, bluetooth and receiver.",
+      "description": "<p>Arcwave Glide Wireless Mouse: Silent clicks, bluetooth and receiver.</p><ul><li>Silent clicks</li><li>Bluetooth and receiver</li><li>70-day battery</li></ul>",
+      "tags": [
+        "Input & Gaming"
+      ],
+      "colors": [],
+      "images": [
+        "photos/a32a379a.jpg",
+        "photos/83842eab.jpg"
+      ],
+      "launchDaysAgo": 560
+    },
+    {
+      "sku": "CT-INPU-062",
+      "ean": "2500006229675",
+      "name": "Arcwave Keys TKL Mechanical Keyboard",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "PERIPH-INPUT",
+      "price": "129.00",
+      "salePrice": "108.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Keys TKL Mechanical Keyboard: Hot-swappable switches, PBT keycaps.",
+      "description": "<p>Arcwave Keys TKL Mechanical Keyboard: Hot-swappable switches, PBT keycaps.</p><ul><li>Hot-swappable switches</li><li>PBT keycaps</li><li>Detachable USB-C cable</li></ul>",
+      "tags": [
+        "Input & Gaming",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/4df5da22.jpg",
+        "photos/a32a379a.jpg"
+      ],
+      "launchDaysAgo": 328
+    },
+    {
+      "sku": "CT-INPU-063",
+      "ean": "2100006321944",
+      "name": "Arcwave Keys Full-Size Mechanical Keyboard",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "PERIPH-INPUT",
+      "price": "149.00",
+      "salePrice": "125.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Keys Full-Size Mechanical Keyboard: Numeric keypad, media dial.",
+      "description": "<p>Arcwave Keys Full-Size Mechanical Keyboard: Numeric keypad, media dial.</p><ul><li>Numeric keypad</li><li>Media dial</li><li>Magnetic wrist rest</li></ul>",
+      "tags": [
+        "Input & Gaming",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/a32a379a.jpg",
+        "photos/4df5da22.jpg"
+      ],
+      "launchDaysAgo": 250
+    },
+    {
+      "sku": "CT-INPU-064",
+      "ean": "2600006469078",
+      "name": "Vexor Wireless Keyboard & Mouse Set",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "PERIPH-INPUT",
+      "price": "59.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Vexor Wireless Keyboard & Mouse Set: Quiet keys, single USB receiver.",
+      "description": "<p>Vexor Wireless Keyboard & Mouse Set: Quiet keys, single USB receiver.</p><ul><li>Quiet keys</li><li>Single USB receiver</li><li>24-month battery life</li></ul>",
+      "tags": [
+        "Input & Gaming",
+        "New"
+      ],
+      "colors": [],
+      "images": [
+        "photos/4df5da22.jpg",
+        "photos/a32a379a.jpg"
+      ],
+      "launchDaysAgo": 561
+    },
+    {
+      "sku": "CT-INPU-065",
+      "ean": "2000006515735",
+      "name": "Brightline Gamepad Pro",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "PERIPH-INPUT",
+      "price": "69.00",
+      "salePrice": "57.99",
+      "vatRate": "19",
+      "shortDescription": "Brightline Gamepad Pro: Hall-effect sticks, two back paddles.",
+      "description": "<p>Brightline Gamepad Pro: Hall-effect sticks, two back paddles.</p><ul><li>Hall-effect sticks</li><li>Two back paddles</li><li>USB-C wired</li></ul>",
+      "tags": [
+        "Input & Gaming",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/f79a8ece.jpg",
+        "photos/e06af940.jpg",
+        "photos/efeabee7.jpg"
+      ],
+      "launchDaysAgo": 210
+    },
+    {
+      "sku": "CT-INPU-066",
+      "ean": "2100006682854",
+      "name": "Brightline Gamepad Wireless",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "PERIPH-INPUT",
+      "price": "59.00",
+      "salePrice": "46.99",
+      "vatRate": "19",
+      "shortDescription": "Brightline Gamepad Wireless: Bluetooth and 2.4 GHz, 40 h battery.",
+      "description": "<p>Brightline Gamepad Wireless: Bluetooth and 2.4 GHz, 40 h battery.</p><ul><li>Bluetooth and 2.4 GHz</li><li>40 h battery</li><li>Works with PC and phone</li></ul>",
+      "tags": [
+        "Input & Gaming",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/e06af940.jpg",
+        "photos/f79a8ece.jpg",
+        "photos/efeabee7.jpg"
+      ],
+      "launchDaysAgo": 654
+    },
+    {
+      "sku": "CT-STOR-067",
+      "ean": "2000006706133",
+      "name": "Vexor Portable SSD",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "NET-STORAGE",
+      "price": "119.00",
+      "salePrice": "100.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor Portable SSD: Up to 1,050 MB/s, drop resistant to 2 m.",
+      "description": "<p>Vexor Portable SSD: Up to 1,050 MB/s, drop resistant to 2 m.</p><ul><li>Up to 1,050 MB/s</li><li>Drop resistant to 2 m</li><li>USB-C, includes two cables</li></ul>",
+      "tags": [
+        "Storage",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/423ae7a8.jpg",
+        "photos/95d42bf0.jpg",
+        "photos/cc0d959b.jpg"
+      ],
+      "launchDaysAgo": 569,
+      "variants": [
+        {
+          "sku": "CT-STOR-067-01",
+          "color": null,
+          "size": "1 TB",
+          "price": "119.00",
+          "salePrice": "88.99"
+        },
+        {
+          "sku": "CT-STOR-067-02",
+          "color": null,
+          "size": "2 TB",
+          "price": "209.00",
+          "salePrice": null
+        },
+        {
+          "sku": "CT-STOR-067-03",
+          "color": null,
+          "size": "4 TB",
+          "price": "299.00",
+          "salePrice": null
+        }
+      ]
+    },
+    {
+      "sku": "CT-STOR-068",
+      "ean": "2100006894998",
+      "name": "Vexor Portable HDD 5 TB",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "NET-STORAGE",
+      "price": "139.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Vexor Portable HDD 5 TB: USB 3.2, automatic backup software.",
+      "description": "<p>Vexor Portable HDD 5 TB: USB 3.2, automatic backup software.</p><ul><li>USB 3.2</li><li>Automatic backup software</li><li>Bus powered</li></ul>",
+      "tags": [
+        "Storage"
+      ],
+      "colors": [],
+      "images": [
+        "photos/95d42bf0.jpg",
+        "photos/423ae7a8.jpg",
+        "photos/cc0d959b.jpg"
+      ],
+      "launchDaysAgo": 68
+    },
+    {
+      "sku": "CT-STOR-069",
+      "ean": "2100006953541",
+      "name": "Vexor Desktop Drive 12 TB",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "NET-STORAGE",
+      "price": "279.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Vexor Desktop Drive 12 TB: 7,200 rpm, USB-C hub on the front.",
+      "description": "<p>Vexor Desktop Drive 12 TB: 7,200 rpm, USB-C hub on the front.</p><ul><li>7,200 rpm</li><li>USB-C hub on the front</li><li>Hardware encryption</li></ul>",
+      "tags": [
+        "Storage",
+        "Bestseller"
+      ],
+      "colors": [],
+      "images": [
+        "photos/cc0d959b.jpg",
+        "photos/423ae7a8.jpg",
+        "photos/95d42bf0.jpg"
+      ],
+      "launchDaysAgo": 405
+    },
+    {
+      "sku": "CT-STOR-070",
+      "ean": "2000007006690",
+      "name": "Orbis NAS 2-Bay",
+      "brand": "Orbis",
+      "manufacturer": "Orbis Devices Inc.",
+      "countryOfOrigin": "US",
+      "category": "NET-STORAGE",
+      "price": "299.00",
+      "salePrice": "238.99",
+      "vatRate": "19",
+      "shortDescription": "Orbis NAS 2-Bay: Two drive bays, 2.5 Gb Ethernet.",
+      "description": "<p>Orbis NAS 2-Bay: Two drive bays, 2.5 Gb Ethernet.</p><ul><li>Two drive bays</li><li>2.5 Gb Ethernet</li><li>Private cloud apps</li></ul>",
+      "tags": [
+        "Storage",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/423ae7a8.jpg",
+        "photos/95d42bf0.jpg",
+        "photos/cc0d959b.jpg"
+      ],
+      "launchDaysAgo": 210
+    },
+    {
+      "sku": "CT-STOR-071",
+      "ean": "2600007131967",
+      "name": "Vexor Internal HDD 4 TB",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "NET-STORAGE",
+      "price": "89.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Vexor Internal HDD 4 TB: 3.5\", 5,400 rpm, 256 MB cache.",
+      "description": "<p>Vexor Internal HDD 4 TB: 3.5\", 5,400 rpm, 256 MB cache.</p><ul><li>3.5\", 5,400 rpm</li><li>256 MB cache</li><li>For desktops and NAS</li></ul>",
+      "tags": [
+        "Storage"
+      ],
+      "colors": [],
+      "images": [
+        "photos/b1e2a5e3.jpg",
+        "photos/3d7a4d9c.jpg",
+        "photos/cc0d959b.jpg"
+      ],
+      "launchDaysAgo": 624
+    },
+    {
+      "sku": "CT-STOR-072",
+      "ean": "2100007266275",
+      "name": "Vexor Internal HDD 8 TB",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "NET-STORAGE",
+      "price": "169.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Vexor Internal HDD 8 TB: 3.5\", 7,200 rpm, CMR recording.",
+      "description": "<p>Vexor Internal HDD 8 TB: 3.5\", 7,200 rpm, CMR recording.</p><ul><li>3.5\", 7,200 rpm</li><li>CMR recording</li><li>3-year warranty</li></ul>",
+      "tags": [
+        "Storage",
+        "Bestseller"
+      ],
+      "colors": [],
+      "images": [
+        "photos/3d7a4d9c.jpg",
+        "photos/b1e2a5e3.jpg",
+        "photos/cc0d959b.jpg"
+      ],
+      "launchDaysAgo": 588
+    },
+    {
+      "sku": "CT-STOR-073",
+      "ean": "2100007326221",
+      "name": "Vexor NAS HDD 16 TB",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "NET-STORAGE",
+      "price": "349.00",
+      "salePrice": "278.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor NAS HDD 16 TB: Rated for 24/7 use, vibration sensors.",
+      "description": "<p>Vexor NAS HDD 16 TB: Rated for 24/7 use, vibration sensors.</p><ul><li>Rated for 24/7 use</li><li>Vibration sensors</li><li>5-year warranty</li></ul>",
+      "tags": [
+        "Storage",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/cc0d959b.jpg",
+        "photos/b1e2a5e3.jpg",
+        "photos/3d7a4d9c.jpg"
+      ],
+      "launchDaysAgo": 420
+    },
+    {
+      "sku": "CT-STOR-074",
+      "ean": "2500007470724",
+      "name": "Vexor microSD 256 GB",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "NET-STORAGE",
+      "price": "29.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Vexor microSD 256 GB: A2 app performance, up to 190 MB/s.",
+      "description": "<p>Vexor microSD 256 GB: A2 app performance, up to 190 MB/s.</p><ul><li>A2 app performance</li><li>Up to 190 MB/s</li><li>Adapter included</li></ul>",
+      "tags": [
+        "Storage"
+      ],
+      "colors": [],
+      "images": [
+        "photos/764c0288.jpg",
+        "photos/0491c3cc.jpg"
+      ],
+      "launchDaysAgo": 190
+    },
+    {
+      "sku": "CT-STOR-075",
+      "ean": "2700007516525",
+      "name": "Vexor SD Card 128 GB",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "NET-STORAGE",
+      "price": "25.00",
+      "salePrice": "20.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor SD Card 128 GB: V30 for 4K video, water and shock proof.",
+      "description": "<p>Vexor SD Card 128 GB: V30 for 4K video, water and shock proof.</p><ul><li>V30 for 4K video</li><li>Water and shock proof</li><li>Up to 170 MB/s</li></ul>",
+      "tags": [
+        "Storage",
+        "Sale",
+        "New"
+      ],
+      "colors": [],
+      "images": [
+        "photos/0491c3cc.jpg",
+        "photos/764c0288.jpg"
+      ],
+      "launchDaysAgo": 15
+    },
+    {
+      "sku": "CT-NETW-076",
+      "ean": "2400007655346",
+      "name": "Arcwave Wi-Fi 7 Router",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "NET-NETWORK",
+      "price": "299.00",
+      "salePrice": "268.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Wi-Fi 7 Router: Tri-band, up to 19 Gb/s, 10 Gb WAN port.",
+      "description": "<p>Arcwave Wi-Fi 7 Router: Tri-band, up to 19 Gb/s, 10 Gb WAN port.</p><ul><li>Tri-band, up to 19 Gb/s</li><li>10 Gb WAN port</li><li>Parental controls</li></ul>",
+      "tags": [
+        "Networking",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/44bbec5b.jpg",
+        "photos/0c358f4c.jpg",
+        "photos/bd3f4975.jpg"
+      ],
+      "launchDaysAgo": 226
+    },
+    {
+      "sku": "CT-NETW-077",
+      "ean": "2700007734936",
+      "name": "Arcwave Wi-Fi 6 Router",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "NET-NETWORK",
+      "price": "129.00",
+      "salePrice": "108.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Wi-Fi 6 Router: Dual-band AX3000, four Gigabit ports.",
+      "description": "<p>Arcwave Wi-Fi 6 Router: Dual-band AX3000, four Gigabit ports.</p><ul><li>Dual-band AX3000</li><li>Four Gigabit ports</li><li>WPA3 security</li></ul>",
+      "tags": [
+        "Networking",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/0c358f4c.jpg",
+        "photos/44bbec5b.jpg",
+        "photos/bd3f4975.jpg"
+      ],
+      "launchDaysAgo": 127
+    },
+    {
+      "sku": "CT-NETW-078",
+      "ean": "2300007842046",
+      "name": "Arcwave Mesh System 3-Pack",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "NET-NETWORK",
+      "price": "349.00",
+      "salePrice": "313.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Mesh System 3-Pack: Covers up to 500 m², seamless roaming.",
+      "description": "<p>Arcwave Mesh System 3-Pack: Covers up to 500 m², seamless roaming.</p><ul><li>Covers up to 500 m²</li><li>Seamless roaming</li><li>App setup</li></ul>",
+      "tags": [
+        "Networking",
+        "Sale",
+        "New",
+        "Bestseller"
+      ],
+      "colors": [],
+      "images": [
+        "photos/bd3f4975.jpg",
+        "photos/44bbec5b.jpg",
+        "photos/0c358f4c.jpg"
+      ],
+      "launchDaysAgo": 459
+    },
+    {
+      "sku": "CT-NETW-079",
+      "ean": "2000007916128",
+      "name": "Arcwave 8-Port Gigabit Switch",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "NET-NETWORK",
+      "price": "29.00",
+      "salePrice": "25.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave 8-Port Gigabit Switch: Plug and play, metal housing.",
+      "description": "<p>Arcwave 8-Port Gigabit Switch: Plug and play, metal housing.</p><ul><li>Plug and play</li><li>Metal housing</li><li>Fanless</li></ul>",
+      "tags": [
+        "Networking",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/72c71ab5.jpg",
+        "photos/674c77a7.jpg",
+        "photos/bd3f4975.jpg"
+      ],
+      "launchDaysAgo": 269
+    },
+    {
+      "sku": "CT-NETW-080",
+      "ean": "2800008068105",
+      "name": "Arcwave 16-Port Managed Switch",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "NET-NETWORK",
+      "price": "199.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Arcwave 16-Port Managed Switch: VLAN and QoS, rack-mountable.",
+      "description": "<p>Arcwave 16-Port Managed Switch: VLAN and QoS, rack-mountable.</p><ul><li>VLAN and QoS</li><li>Rack-mountable</li><li>Two SFP ports</li></ul>",
+      "tags": [
+        "Networking"
+      ],
+      "colors": [],
+      "images": [
+        "photos/674c77a7.jpg",
+        "photos/72c71ab5.jpg",
+        "photos/bd3f4975.jpg"
+      ],
+      "launchDaysAgo": 538
+    },
+    {
+      "sku": "CT-NETW-081",
+      "ean": "2100008190012",
+      "name": "Arcwave Cat 6 Cable 5 m",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "NET-NETWORK",
+      "price": "9.00",
+      "salePrice": "8.10",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Cat 6 Cable 5 m: Up to 10 Gb/s over 55 m, snagless connectors.",
+      "description": "<p>Arcwave Cat 6 Cable 5 m: Up to 10 Gb/s over 55 m, snagless connectors.</p><ul><li>Up to 10 Gb/s over 55 m</li><li>Snagless connectors</li><li>Pure copper</li></ul>",
+      "tags": [
+        "Networking",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/39d01dce.jpg",
+        "photos/3dccc53b.jpg",
+        "photos/946ac4f2.jpg"
+      ],
+      "launchDaysAgo": 616
+    },
+    {
+      "sku": "CT-NETW-082",
+      "ean": "2600008277299",
+      "name": "Arcwave Cat 6 Cable 10 m",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "NET-NETWORK",
+      "price": "14.00",
+      "salePrice": "11.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Cat 6 Cable 10 m: Up to 10 Gb/s over 55 m, snagless connectors.",
+      "description": "<p>Arcwave Cat 6 Cable 10 m: Up to 10 Gb/s over 55 m, snagless connectors.</p><ul><li>Up to 10 Gb/s over 55 m</li><li>Snagless connectors</li><li>Pure copper</li></ul>",
+      "tags": [
+        "Networking",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/3dccc53b.jpg",
+        "photos/39d01dce.jpg",
+        "photos/946ac4f2.jpg"
+      ],
+      "launchDaysAgo": 178
+    },
+    {
+      "sku": "CT-PRIN-083",
+      "ean": "2400008386300",
+      "name": "Vexor InkJet 3000 All-in-One",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "OFFICE-PRINT",
+      "price": "99.00",
+      "salePrice": "88.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor InkJet 3000 All-in-One: Print, scan and copy, wi-Fi and app printing.",
+      "description": "<p>Vexor InkJet 3000 All-in-One: Print, scan and copy, wi-Fi and app printing.</p><ul><li>Print, scan and copy</li><li>Wi-Fi and app printing</li><li>Auto duplex</li></ul>",
+      "tags": [
+        "Printers & Ink",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/f19a3a32.jpg",
+        "photos/c067c048.jpg",
+        "photos/ad5a33fe.jpg"
+      ],
+      "launchDaysAgo": 413
+    },
+    {
+      "sku": "CT-PRIN-084",
+      "ean": "2400008491851",
+      "name": "Vexor InkJet 5000 All-in-One",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "OFFICE-PRINT",
+      "price": "199.00",
+      "salePrice": "158.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor InkJet 5000 All-in-One: 35-page document feeder, refillable ink tanks.",
+      "description": "<p>Vexor InkJet 5000 All-in-One: 35-page document feeder, refillable ink tanks.</p><ul><li>35-page document feeder</li><li>Refillable ink tanks</li><li>Fax</li></ul>",
+      "tags": [
+        "Printers & Ink",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/c067c048.jpg",
+        "photos/f19a3a32.jpg",
+        "photos/ad5a33fe.jpg"
+      ],
+      "launchDaysAgo": 295
+    },
+    {
+      "sku": "CT-PRIN-085",
+      "ean": "2900008507007",
+      "name": "Vexor Laser Pro M400",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "OFFICE-PRINT",
+      "price": "279.00",
+      "salePrice": "222.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor Laser Pro M400: 40 pages per minute, gigabit Ethernet.",
+      "description": "<p>Vexor Laser Pro M400: 40 pages per minute, gigabit Ethernet.</p><ul><li>40 pages per minute</li><li>Gigabit Ethernet</li><li>550-sheet tray</li></ul>",
+      "tags": [
+        "Printers & Ink",
+        "Sale",
+        "New"
+      ],
+      "colors": [],
+      "images": [
+        "photos/ad5a33fe.jpg",
+        "photos/f19a3a32.jpg",
+        "photos/c067c048.jpg"
+      ],
+      "launchDaysAgo": 653
+    },
+    {
+      "sku": "CT-PRIN-086",
+      "ean": "2500008665174",
+      "name": "Vexor Ink Cartridge Multipack",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "OFFICE-PRINT",
+      "price": "49.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Vexor Ink Cartridge Multipack: Black, cyan, magenta, yellow, for InkJet 3000.",
+      "description": "<p>Vexor Ink Cartridge Multipack: Black, cyan, magenta, yellow, for InkJet 3000.</p><ul><li>Black, cyan, magenta, yellow</li><li>For InkJet 3000</li><li>Up to 400 pages each</li></ul>",
+      "tags": [
+        "Printers & Ink"
+      ],
+      "colors": [],
+      "images": [
+        "photos/1aaada26.jpg",
+        "photos/f19a3a32.jpg",
+        "photos/c067c048.jpg"
+      ],
+      "launchDaysAgo": 56
+    },
+    {
+      "sku": "CT-ACC-087",
+      "ean": "2600008778253",
+      "name": "Vexor 65 W USB-C Charger",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "OFFICE-ACC",
+      "price": "49.00",
+      "salePrice": "38.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor 65 W USB-C Charger: GaN technology, two USB-C ports.",
+      "description": "<p>Vexor 65 W USB-C Charger: GaN technology, two USB-C ports.</p><ul><li>GaN technology</li><li>Two USB-C ports</li><li>Foldable plug</li></ul>",
+      "tags": [
+        "Accessories",
+        "Sale",
+        "New"
+      ],
+      "colors": [],
+      "images": [
+        "photos/6d413876.jpg",
+        "photos/6db2b163.jpg"
+      ],
+      "launchDaysAgo": 261
+    },
+    {
+      "sku": "CT-ACC-088",
+      "ean": "2700008823653",
+      "name": "Vexor 100 W GaN Charger",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "OFFICE-ACC",
+      "price": "79.00",
+      "salePrice": "66.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor 100 W GaN Charger: Charges a laptop and phone, three USB-C, one USB-A.",
+      "description": "<p>Vexor 100 W GaN Charger: Charges a laptop and phone, three USB-C, one USB-A.</p><ul><li>Charges a laptop and phone</li><li>Three USB-C, one USB-A</li><li>Travel size</li></ul>",
+      "tags": [
+        "Accessories",
+        "Sale",
+        "New",
+        "Bestseller"
+      ],
+      "colors": [],
+      "images": [
+        "photos/6db2b163.jpg",
+        "photos/6d413876.jpg"
+      ],
+      "launchDaysAgo": 256
+    },
+    {
+      "sku": "CT-ACC-089",
+      "ean": "2100008933367",
+      "name": "Orbis Magnetic Power Bank",
+      "brand": "Orbis",
+      "manufacturer": "Orbis Devices Inc.",
+      "countryOfOrigin": "US",
+      "category": "OFFICE-ACC",
+      "price": "79.00",
+      "salePrice": "70.99",
+      "vatRate": "19",
+      "shortDescription": "Orbis Magnetic Power Bank: 5,000 mAh, snaps to the back of the phone.",
+      "description": "<p>Orbis Magnetic Power Bank: 5,000 mAh, snaps to the back of the phone.</p><ul><li>5,000 mAh</li><li>Snaps to the back of the phone</li><li>Pass-through charging</li></ul>",
+      "tags": [
+        "Accessories",
+        "Sale",
+        "New"
+      ],
+      "colors": [],
+      "images": [
+        "photos/6d413876.jpg",
+        "photos/6db2b163.jpg"
+      ],
+      "launchDaysAgo": 58
+    },
+    {
+      "sku": "CT-ACC-090",
+      "ean": "2600009074637",
+      "name": "Orbis Power Bank 20,000 mAh",
+      "brand": "Orbis",
+      "manufacturer": "Orbis Devices Inc.",
+      "countryOfOrigin": "US",
+      "category": "OFFICE-ACC",
+      "price": "59.00",
+      "salePrice": "49.99",
+      "vatRate": "19",
+      "shortDescription": "Orbis Power Bank 20,000 mAh: 65 W output, charges a laptop.",
+      "description": "<p>Orbis Power Bank 20,000 mAh: 65 W output, charges a laptop.</p><ul><li>65 W output</li><li>Charges a laptop</li><li>Display with charge level</li></ul>",
+      "tags": [
+        "Accessories",
+        "Sale",
+        "New"
+      ],
+      "colors": [],
+      "images": [
+        "photos/6db2b163.jpg",
+        "photos/6d413876.jpg"
+      ],
+      "launchDaysAgo": 620
+    },
+    {
+      "sku": "CT-ACC-091",
+      "ean": "2800009122448",
+      "name": "Vexor USB-C Cable 1 m",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "OFFICE-ACC",
+      "price": "15.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Vexor USB-C Cable 1 m: 100 W power delivery, braided.",
+      "description": "<p>Vexor USB-C Cable 1 m: 100 W power delivery, braided.</p><ul><li>100 W power delivery</li><li>Braided</li><li>USB 2.0 data</li></ul>",
+      "tags": [
+        "Accessories"
+      ],
+      "colors": [],
+      "images": [
+        "photos/4a0f12ac.jpg",
+        "photos/45f897e6.jpg",
+        "photos/931e5914.jpg"
+      ],
+      "launchDaysAgo": 302
+    },
+    {
+      "sku": "CT-ACC-092",
+      "ean": "2400009283127",
+      "name": "Vexor USB-C Cable 2 m",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "OFFICE-ACC",
+      "price": "19.00",
+      "salePrice": "15.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor USB-C Cable 2 m: 240 W power delivery, braided.",
+      "description": "<p>Vexor USB-C Cable 2 m: 240 W power delivery, braided.</p><ul><li>240 W power delivery</li><li>Braided</li><li>Cable tie included</li></ul>",
+      "tags": [
+        "Accessories",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/45f897e6.jpg",
+        "photos/4a0f12ac.jpg",
+        "photos/931e5914.jpg"
+      ],
+      "launchDaysAgo": 644
+    },
+    {
+      "sku": "CT-ACC-093",
+      "ean": "2900009396945",
+      "name": "Vexor USB-A to USB-C Cable",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "OFFICE-ACC",
+      "price": "12.00",
+      "salePrice": "8.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor USB-A to USB-C Cable: Fast charging, 1 m.",
+      "description": "<p>Vexor USB-A to USB-C Cable: Fast charging, 1 m.</p><ul><li>Fast charging</li><li>1 m</li><li>Reinforced connectors</li></ul>",
+      "tags": [
+        "Accessories",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/931e5914.jpg",
+        "photos/4a0f12ac.jpg",
+        "photos/45f897e6.jpg"
+      ],
+      "launchDaysAgo": 199
+    },
+    {
+      "sku": "CT-ACC-094",
+      "ean": "2300009406475",
+      "name": "Vexor USB-C Hub 7-in-1",
+      "brand": "Vexor",
+      "manufacturer": "Vexor Electronics Ltd.",
+      "countryOfOrigin": "TW",
+      "category": "OFFICE-ACC",
+      "price": "49.00",
+      "salePrice": "40.99",
+      "vatRate": "19",
+      "shortDescription": "Vexor USB-C Hub 7-in-1: HDMI 4K60, SD and microSD slots.",
+      "description": "<p>Vexor USB-C Hub 7-in-1: HDMI 4K60, SD and microSD slots.</p><ul><li>HDMI 4K60</li><li>SD and microSD slots</li><li>100 W pass-through</li></ul>",
+      "tags": [
+        "Accessories",
+        "Sale",
+        "New"
+      ],
+      "colors": [],
+      "images": [
+        "photos/9782bc4b.jpg",
+        "photos/4a0f12ac.jpg",
+        "photos/45f897e6.jpg"
+      ],
+      "launchDaysAgo": 648
+    },
+    {
+      "sku": "CT-ACC-095",
+      "ean": "2900009506238",
+      "name": "Arcwave HD Webcam 1080p",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "OFFICE-ACC",
+      "price": "59.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Arcwave HD Webcam 1080p: 1080p at 30 fps, dual microphones.",
+      "description": "<p>Arcwave HD Webcam 1080p: 1080p at 30 fps, dual microphones.</p><ul><li>1080p at 30 fps</li><li>Dual microphones</li><li>Privacy shutter</li></ul>",
+      "tags": [
+        "Accessories"
+      ],
+      "colors": [],
+      "images": [
+        "photos/57095844.jpg"
+      ],
+      "launchDaysAgo": 109
+    },
+    {
+      "sku": "CT-ACC-096",
+      "ean": "2200009690211",
+      "name": "Arcwave 4K Webcam",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "OFFICE-ACC",
+      "price": "149.00",
+      "salePrice": null,
+      "vatRate": "19",
+      "shortDescription": "Arcwave 4K Webcam: 4K with HDR, auto framing.",
+      "description": "<p>Arcwave 4K Webcam: 4K with HDR, auto framing.</p><ul><li>4K with HDR</li><li>Auto framing</li><li>Wide 90° lens</li></ul>",
+      "tags": [
+        "Accessories"
+      ],
+      "colors": [],
+      "images": [
+        "photos/57095844.jpg"
+      ],
+      "launchDaysAgo": 245
+    },
+    {
+      "sku": "CT-ACC-097",
+      "ean": "2500009756314",
+      "name": "Brightline Laptop Sleeve 14\"",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "OFFICE-ACC",
+      "price": "29.00",
+      "salePrice": "22.99",
+      "vatRate": "19",
+      "shortDescription": "Brightline Laptop Sleeve 14\": Water-repellent, plush lining.",
+      "description": "<p>Brightline Laptop Sleeve 14\": Water-repellent, plush lining.</p><ul><li>Water-repellent</li><li>Plush lining</li><li>Front pocket</li></ul>",
+      "tags": [
+        "Accessories",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/7c641909.jpg",
+        "photos/63d83306.jpg"
+      ],
+      "launchDaysAgo": 511
+    },
+    {
+      "sku": "CT-ACC-098",
+      "ean": "2900009834928",
+      "name": "Brightline Laptop Messenger 16\"",
+      "brand": "Brightline",
+      "manufacturer": "Brightline Systems B.V.",
+      "countryOfOrigin": "NL",
+      "category": "OFFICE-ACC",
+      "price": "79.00",
+      "salePrice": "70.99",
+      "vatRate": "19",
+      "shortDescription": "Brightline Laptop Messenger 16\": Padded laptop compartment, shoulder strap.",
+      "description": "<p>Brightline Laptop Messenger 16\": Padded laptop compartment, shoulder strap.</p><ul><li>Padded laptop compartment</li><li>Shoulder strap</li><li>Leather trim</li></ul>",
+      "tags": [
+        "Accessories",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/63d83306.jpg",
+        "photos/7c641909.jpg"
+      ],
+      "launchDaysAgo": 460
+    },
+    {
+      "sku": "CT-ACC-099",
+      "ean": "2200009997754",
+      "name": "Arcwave Projector Mini",
+      "brand": "Arcwave",
+      "manufacturer": "Arcwave Audio GmbH",
+      "countryOfOrigin": "DE",
+      "category": "OFFICE-ACC",
+      "price": "299.00",
+      "salePrice": "238.99",
+      "vatRate": "19",
+      "shortDescription": "Arcwave Projector Mini: 1080p up to 120\", built-in speaker.",
+      "description": "<p>Arcwave Projector Mini: 1080p up to 120\", built-in speaker.</p><ul><li>1080p up to 120\"</li><li>Built-in speaker</li><li>Battery powered</li></ul>",
+      "tags": [
+        "Accessories",
+        "Sale"
+      ],
+      "colors": [],
+      "images": [
+        "photos/f446a757.jpg"
+      ],
+      "launchDaysAgo": 338
+    }
+  ]
+}

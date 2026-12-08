@@ -1,0 +1,10 @@
+framework:
+    messenger:
+        transports:
+            catlyn_core: 'amqp://rabbitmq:5672/%2f/catlyn_core'
+            catlyn_maintenance: 'amqp://rabbitmq:5672/%2f/catlyn_maintenance'
+            catlyn_scheduled_tasks: 'amqp://rabbitmq:5672/%2f/catlyn_scheduled_tasks'
+            catlyn_image_optimize: 'amqp://rabbitmq:5672/%2f/catlyn_image_optimize'
+            catlyn_asset_update: 'amqp://rabbitmq:5672/%2f/catlyn_asset_update'
+            # on RabbitMQ too: a database queue would let the workers create tables before catlyn-install runs
+            catlyn_search_backend_message: 'amqp://rabbitmq:5672/%2f/catlyn_search_backend_message'

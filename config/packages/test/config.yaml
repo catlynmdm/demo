@@ -1,0 +1,122 @@
+imports:
+    - { resource: ../dev/config.yaml }
+    - { resource: asset_storage.php }
+
+doctrine:
+    dbal:
+        connections:
+            default:
+                # doctrine-bundle 3 does not allow "url" next to host/user/..., so split the DSN
+                host: '%env(string:key:host:url:CATLYN_TEST_DB_DSN)%'
+                port: '%env(int:default:catlyn_test.db.port:key:port:url:CATLYN_TEST_DB_DSN)%'
+                dbname: '%env(string:key:path:url:CATLYN_TEST_DB_DSN)%'
+                user: '%env(string:key:user:url:CATLYN_TEST_DB_DSN)%'
+                password: '%env(string:key:pass:url:CATLYN_TEST_DB_DSN)%'
+
+framework:
+    cache:
+        pools:
+            catlyn.cache.pool:
+                public: true
+                tags: true
+                default_lifetime: 31536000
+                adapter: cache.adapter.array
+
+catlyn:
+    email:
+        sender:
+            name: Catlyn Tests
+            email: catlyn-test@example.com
+        return:
+            name: Catlyn Tests
+            email: catlyn-test@example.com
+    workflows:
+        catlyn_test_review:
+            label: 'Test review'
+            type: 'state_machine'
+            supports:
+                - 'Catlyn\Model\Asset'
+            initial_markings: draft
+            marking_store:
+                type: state_table
+            places:
+                draft:
+                    label: 'Draft'
+                review:
+                    label: 'In review'
+                approved:
+                    label: 'Approved'
+            transitions:
+                submit:
+                    from: draft
+                    to: review
+                    options:
+                        label: 'Submit'
+                approve:
+                    from: review
+                    to: approved
+                    options:
+                        label: 'Approve'
+                reject:
+                    from: review
+                    to: draft
+                    options:
+                        label: 'Reject'
+
+    # tests change these settings at runtime, so keep them in the database
+    config_location:
+        image_thumbnails:
+            write_target:
+                type: 'settings-store'
+        video_thumbnails:
+            write_target:
+                type: 'settings-store'
+        document_types:
+            write_target:
+                type: 'settings-store'
+        predefined_properties:
+            write_target:
+                type: 'settings-store'
+        predefined_asset_metadata:
+            write_target:
+                type: 'settings-store'
+        perspectives:
+            write_target:
+                type: 'settings-store'
+        custom_views:
+            write_target:
+                type: 'settings-store'
+        object_custom_layouts:
+            write_target:
+                type: 'settings-store'
+        select_options:
+            write_target:
+                type: 'settings-store'
+            read_target:
+                type: 'settings-store'
+        system_settings:
+            write_target:
+                type: 'settings-store'
+            read_target:
+                type: 'settings-store'
+
+parameters:
+    catlyn_test.db.dsn: '%env(CATLYN_TEST_DB_DSN)%'
+    catlyn_test.db.port: 3306
+    env(CATLYN_TEST_DB_DSN): ~
+    catlyn.encryption.secret: 'def00000fc1e34a17a03e2ef85329325b0736a5941633f8062f6b0a1a20f416751af119256bea0abf83ac33ef656b3fff087e1ce71fa6b8810d7f854fe2781f3fe4507f6'
+
+services:
+    # lets tests swap the version storage adapter at runtime
+    Catlyn\Model\Version\Adapter\ProxyVersionStorageAdapter:
+        autowire: true
+
+    Catlyn\Model\Version\Adapter\VersionStorageAdapterInterface:
+        public: true
+        alias: Catlyn\Model\Version\Adapter\ProxyVersionStorageAdapter
+
+when@test:
+    framework:
+        test: true
+        session:
+            storage_factory_id: session.storage.factory.mock_file

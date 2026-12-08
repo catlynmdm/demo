@@ -1,0 +1,56 @@
+# Demo review workflow for the Product class (dev only)
+catlyn:
+    workflows:
+        product_review:
+            label: 'Product review'
+            type: 'state_machine'
+            supports:
+                - 'Catlyn\Model\DataObject\Product'
+            initial_markings: draft
+            marking_store:
+                type: state_table
+            places:
+                draft:
+                    label: 'Draft'
+                    color: '#64748b'
+                in_review:
+                    label: 'In review'
+                    color: '#f59e0b'
+                approved:
+                    label: 'Approved'
+                    color: '#3b82f6'
+                live:
+                    label: 'Live'
+                    color: '#10b981'
+            transitions:
+                submit:
+                    from: draft
+                    to: in_review
+                    options:
+                        label: 'Submit for review'
+                        notes:
+                            commentEnabled: true
+                approve:
+                    from: in_review
+                    to: approved
+                    options:
+                        label: 'Approve'
+                reject:
+                    from: in_review
+                    to: draft
+                    options:
+                        label: 'Reject'
+                        notes:
+                            commentEnabled: true
+                            commentRequired: true
+                go_live:
+                    from: approved
+                    to: live
+                    options:
+                        label: 'Go live'
+                        changePublishedState: force_published
+                withdraw:
+                    from: [approved, live]
+                    to: draft
+                    options:
+                        label: 'Back to draft'

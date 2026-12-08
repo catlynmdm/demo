@@ -1,0 +1,2 @@
+_catlyn_dev:
+    resource: "@CatlynCoreBundle/config/routing_dev.yaml"
