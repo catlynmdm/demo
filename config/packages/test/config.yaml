@@ -100,6 +100,10 @@ catlyn:
             read_target:
                 type: 'settings-store'
 
+# small, so tests reach the upload job without sending 100 MB
+catlyn_workspace:
+    upload_job_mb: 1
+
 parameters:
     catlyn_test.db.dsn: '%env(CATLYN_TEST_DB_DSN)%'
     catlyn_test.db.port: 3306
