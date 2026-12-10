@@ -1,3 +1,0 @@
-# The demo store's review workflow for the Product class (dev only)
-imports:
-    - { resource: '../../../demo/config/product_workflow.yaml' }
