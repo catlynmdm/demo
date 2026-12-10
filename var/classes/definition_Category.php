@@ -234,7 +234,7 @@ return \Catlyn\Model\DataObject\ClassDefinition::__set_state(array(
      'labelWidth' => 100,
      'labelAlign' => 'left',
   )),
-   'icon' => '/bundles/catlynadmin/img/flat-color-icons/genealogy.svg',
+   'icon' => '/bundles/catlynworkspace/icons/category.svg',
    'group' => NULL,
    'showAppLoggerTab' => false,
    'linkGeneratorReference' => NULL,

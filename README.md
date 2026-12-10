@@ -11,7 +11,9 @@ docker compose up -d
 docker compose exec php vendor/bin/catlyn-install
 ```
 
-Then open the workspace at <http://localhost:8090/app> or the admin UI at <http://localhost:8090/admin>.
+Then open the workspace at <http://localhost/app> or the admin UI at <http://localhost/admin>.
+
+Port 80 already in use? Start with `CATLYN_HTTP_PORT=8080 docker compose up -d` and open <http://localhost:8080> instead.
 
 The demo also has one user per team, all with the password `Catlyn-Demo-2026!`, to show what each
 role sees: `pm.mueller` (product manager), `content.schmidt` (marketing), `pricing.weber`

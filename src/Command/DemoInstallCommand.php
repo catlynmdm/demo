@@ -21,6 +21,7 @@ use Vezo\CatlynWorkspaceBundle\Completeness\ChannelRepository;
 use Vezo\CatlynWorkspaceBundle\Completeness\CompletenessStore;
 use Vezo\CatlynWorkspaceBundle\Completeness\RuleRepository;
 use Vezo\CatlynWorkspaceBundle\Config\ClassConfigRepository;
+use Vezo\CatlynWorkspaceBundle\Icons\CatlynIcons;
 use Vezo\CatlynWorkspaceBundle\Workflow\WorkflowService;
 
 /**
@@ -112,6 +113,12 @@ final class DemoInstallCommand extends Command
             'colors' => array_combine($colors, array_map('ucfirst', $colors)),
             'tags' => array_combine($tags, $tags),
         ]);
+        foreach ([[$product, 'product'], [$category, 'category']] as [$class, $icon]) {
+            if ($class->getIcon() !== CatlynIcons::url($icon)) {
+                $class->setIcon(CatlynIcons::url($icon));
+                $class->save();
+            }
+        }
         $workflow = $this->workflows->forClass('Product')[0]['name'] ?? null;
         $this->configs->save($product->getId(), $this->productLayout($workflow !== null));
         $this->channels->replace([
