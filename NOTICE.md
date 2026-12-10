@@ -1,6 +1,6 @@
 # Notice
 
-Catlyn is a modified version ("fork") of the following software by Pimcore GmbH, used under the terms of the GNU General Public License version 3:
+Catlyn is a modified version ("fork") of the following software, used under the terms of the GNU General Public License version 3:
 
 | Catlyn package | Based on | Upstream version |
 | --- | --- | --- |
@@ -9,11 +9,9 @@ Catlyn is a modified version ("fork") of the following software by Pimcore GmbH,
 | `catlyn/quill-bundle` | `pimcore/quill-bundle` | 1.0.3 |
 | application skeleton | `pimcore/skeleton` | 2024.4.2 |
 
-Original work: Copyright (c) Pimcore GmbH (https://pimcore.com), licensed GPLv3 / Pimcore Commercial License (PCL). Catlyn is distributed **only under GPLv3**. The Pimcore Commercial License does not apply to Catlyn.
+The upstream software is licensed GPLv3 / Pimcore Commercial License (PCL). Catlyn is distributed **only under GPLv3**; the commercial license does not apply to Catlyn. Copyright and trademark notices of the original work are in [LICENSE.md](LICENSE.md).
 
-The per-file source headers were consolidated into a Catlyn GPLv3 header that refers to this file and LICENSE.md. The copyright of the original work remains with Pimcore GmbH, and this notice and the upstream license files are distributed with the source code to preserve it.
-
-"Pimcore" is a trademark of Pimcore GmbH. Catlyn is not affiliated with or endorsed by Pimcore GmbH.
+The per-file source headers were consolidated into a Catlyn GPLv3 header that refers to this file and LICENSE.md. This notice and the license files are distributed with the source code.
 
 ## Modifications
 

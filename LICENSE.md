@@ -20,7 +20,9 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 ---
 
-This fork is named "Catlyn" and is not affiliated with Pimcore GmbH.
+This fork is named "Catlyn". The copyright of the original work remains with Pimcore GmbH.
+Pimcore® is a trademark of Pimcore GmbH. Catlyn is not affiliated with or endorsed by Pimcore GmbH.
+Other product names are trademarks of their respective owners.
 For the original Pimcore project, visit https://pimcore.com
 
 ---
