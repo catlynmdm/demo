@@ -2,7 +2,7 @@
   "name": "catlyn/demo",
   "description": "Catlyn demo: a computer store with products, variants, categories and photos, to try Catlyn",
   "type": "project",
-  "license": "GPL-3.0-or-later",
+  "license": "GPL-3.0-only",
   "homepage": "https://catlyn.io",
   "config": {
     "optimize-autoloader": true,
