@@ -62,6 +62,10 @@ catlyn:
                     to: draft
                     options:
                         label: 'Reject'
+                # no options on purpose: the config tree must fill in the defaults
+                reopen:
+                    from: approved
+                    to: draft
 
     # tests change these settings at runtime, so keep them in the database
     config_location:
