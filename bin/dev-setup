@@ -1,0 +1,70 @@
+#!/usr/bin/env bash
+# Sets up a development copy of Catlyn in one go: builds and starts the Docker stack,
+# installs the PHP dependencies, installs Catlyn with an admin user and loads sample products.
+# Safe to run again: an installed database is kept.
+#
+# Usage: bin/dev-setup [--no-demo] [--products=N]
+#
+# Environment:
+#   CATLYN_ADMIN_USER, CATLYN_ADMIN_PASSWORD   admin login to create (default: admin / catlyn-admin)
+#   CATLYN_HTTP_PORT                           port on 127.0.0.1 (default: 8090)
+set -euo pipefail
+
+cd "$(dirname "$0")/.."
+
+demo=1
+products=200
+for arg in "$@"; do
+    case $arg in
+        --no-demo) demo=0 ;;
+        --products=*) products=${arg#*=} ;;
+        -h|--help) sed -n '2,11p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+        *) echo "Unknown option: $arg (see bin/dev-setup --help)" >&2; exit 1 ;;
+    esac
+done
+
+admin_user=${CATLYN_ADMIN_USER:-admin}
+admin_password=${CATLYN_ADMIN_PASSWORD:-catlyn-admin}
+port=${CATLYN_HTTP_PORT:-8090}
+
+step() { printf '\n\033[1;34m==> %s\033[0m\n' "$*"; }
+
+if ! docker compose version > /dev/null 2>&1; then
+    echo "Docker with the Compose plugin is required: https://docs.docker.com/get-docker/" >&2
+    exit 1
+fi
+
+# on Linux the containers run as your user, so files they create stay yours
+if [ "$(uname -s)" = Linux ]; then
+    export CATLYN_UID=${CATLYN_UID:-$(id -u)} CATLYN_GID=${CATLYN_GID:-$(id -g)}
+fi
+
+step "Building and starting the Docker stack"
+docker compose up -d --build --wait
+
+step "Installing PHP dependencies"
+docker compose exec -T php composer install --no-interaction
+
+if docker compose exec -T db mariadb -ucatlyn -pcatlyn catlyn -e 'SELECT 1 FROM users LIMIT 1' > /dev/null 2>&1; then
+    step "Catlyn is installed already, keeping the database"
+    fresh=0
+else
+    step "Installing Catlyn"
+    docker compose exec -T \
+        -e CATLYN_INSTALL_ADMIN_USERNAME="$admin_user" \
+        -e CATLYN_INSTALL_ADMIN_PASSWORD="$admin_password" \
+        php vendor/bin/catlyn-install --no-interaction
+    fresh=1
+fi
+
+if [ "$demo" = 1 ] && [ "$fresh" = 1 ]; then
+    step "Loading $products sample products"
+    docker compose exec -T php bin/console catlyn:workspace:demo --products="$products"
+fi
+
+step "Ready"
+echo "  Workspace:  http://localhost:$port/app"
+echo "  Admin UI:   http://localhost:$port/admin"
+[ "$fresh" = 1 ] && echo "  Sign in:    $admin_user / $admin_password"
+echo
+echo "  Stop with 'docker compose stop', start again with 'docker compose up -d'."
