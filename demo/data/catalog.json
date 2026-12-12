@@ -213,6 +213,9 @@
           "price": "1349.00",
           "salePrice": null
         }
+      ],
+      "missing": [
+        "gallery"
       ]
     },
     {
@@ -270,6 +273,9 @@
           "price": "2249.00",
           "salePrice": null
         }
+      ],
+      "missing": [
+        "description"
       ]
     },
     {
@@ -322,7 +328,11 @@
         "photos/6a5acde4.jpg",
         "photos/d7ba3906.jpg"
       ],
-      "launchDaysAgo": 300
+      "launchDaysAgo": 300,
+      "missing": [
+        "shortDescription",
+        "description"
+      ]
     },
     {
       "sku": "CT-LAPT-006",
@@ -347,7 +357,10 @@
         "photos/6a5acde4.jpg",
         "photos/d7ba3906.jpg"
       ],
-      "launchDaysAgo": 400
+      "launchDaysAgo": 400,
+      "missing": [
+        "ean"
+      ]
     },
     {
       "sku": "CT-LAPT-007",
@@ -397,7 +410,11 @@
         "photos/6a5acde4.jpg",
         "photos/d7ba3906.jpg"
       ],
-      "launchDaysAgo": 349
+      "launchDaysAgo": 349,
+      "missing": [
+        "gallery",
+        "ean"
+      ]
     },
     {
       "sku": "CT-LAPT-009",
@@ -421,7 +438,11 @@
         "photos/6a5acde4.jpg",
         "photos/d7ba3906.jpg"
       ],
-      "launchDaysAgo": 257
+      "launchDaysAgo": 257,
+      "missing": [
+        "description",
+        "gallery"
+      ]
     },
     {
       "sku": "CT-LAPT-010",
@@ -472,7 +493,13 @@
         "photos/6a5acde4.jpg",
         "photos/bbc01b31.jpg"
       ],
-      "launchDaysAgo": 124
+      "launchDaysAgo": 124,
+      "missing": [
+        "shortDescription",
+        "description",
+        "gallery",
+        "ean"
+      ]
     },
     {
       "sku": "CT-LAPT-012",
@@ -522,7 +549,14 @@
         "photos/6a5acde4.jpg",
         "photos/d7ba3906.jpg"
       ],
-      "launchDaysAgo": 48
+      "launchDaysAgo": 48,
+      "missing": [
+        "shortDescription",
+        "description",
+        "gallery",
+        "ean",
+        "categories"
+      ]
     },
     {
       "sku": "CT-LAPT-014",

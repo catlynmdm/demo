@@ -201,6 +201,9 @@ final class DemoInstallCommand extends Command
     private function product(array $d, int $i, DataObject\Folder $folder, array $categories): int
     {
         $images = array_map($this->photo(...), $d['images']);
+        // a few products leave fields out on purpose, so completeness differs from product to product
+        $gaps = array_flip($d['missing'] ?? []);
+        $unless = static fn (string $field, mixed $value): mixed => isset($gaps[$field]) ? null : $value;
 
         $class = self::PRODUCT_CLASS;
         $p = DataObject::getByPath('/Products/' . $d['sku']) ?? new $class();
@@ -208,14 +211,14 @@ final class DemoInstallCommand extends Command
         $p->setParent($folder);
         $p->setKey($d['sku']);
         $p->set('sku', $d['sku']);
-        $p->set('ean', $d['ean']);
+        $p->set('ean', $unless('ean', $d['ean']));
         $p->set('mpn', strtoupper(substr(preg_replace('/[^A-Za-z]/', '', $d['brand']), 0, 3)) . '-' . substr($d['ean'], -6));
         foreach (Tool::getValidLanguages() as $lang) {
             $p->set('name', $d['name'], $lang);
-            $p->set('shortDescription', $lang === 'en' ? $d['shortDescription'] : null, $lang);
-            $p->set('description', $lang === 'en' ? $d['description'] : null, $lang);
+            $p->set('shortDescription', $lang === 'en' ? $unless('shortDescription', $d['shortDescription']) : null, $lang);
+            $p->set('description', $lang === 'en' ? $unless('description', $d['description']) : null, $lang);
         }
-        $p->set('brand', $d['brand']);
+        $p->set('brand', $unless('brand', $d['brand']));
         $p->set('manufacturer', $d['manufacturer']);
         $p->set('productType', 'single');
         $p->set('countryOfOrigin', $d['countryOfOrigin']);
@@ -226,8 +229,8 @@ final class DemoInstallCommand extends Command
         $p->set('cost', number_format((float) $d['price'] * .6, 2, '.', ''));
         $p->set('vatRate', $d['vatRate']);
         $p->set('mainImage', $images[0]);
-        $p->set('gallery', new DataObject\Data\ImageGallery(array_map(fn ($img) => new DataObject\Data\Hotspotimage($img), \array_slice($images, 1))));
-        $p->set('categories', [$categories[$d['category']]]);
+        $p->set('gallery', new DataObject\Data\ImageGallery(isset($gaps['gallery']) ? [] : array_map(fn ($img) => new DataObject\Data\Hotspotimage($img), \array_slice($images, 1))));
+        $p->set('categories', isset($gaps['categories']) ? [] : [$categories[$d['category']]]);
         $p->set('colors', $d['colors']);
         $p->set('tags', $d['tags']);
         $p->set('fragile', \in_array($d['category'], self::FRAGILE, true));
@@ -297,10 +300,10 @@ final class DemoInstallCommand extends Command
                     ['id' => 'system', 'label' => 'System'],
                 ],
                 'columns' => [
+                    ['field' => '@completeness', 'group' => 'product', 'width' => 100, 'label' => 'Complete'],
                     ['field' => 'mainImage', 'group' => 'product', 'width' => 64, 'renderer' => 'thumbnail', 'label' => ''],
                     ['field' => 'sku', 'group' => 'product', 'width' => 140, 'renderer' => 'mono'],
                     ['field' => 'name', 'group' => 'product', 'width' => 320],
-                    ['field' => '@completeness', 'group' => 'product', 'width' => 110, 'label' => 'Complete'],
                     ['field' => 'brand', 'group' => 'product', 'width' => 140],
                     ['field' => 'price', 'group' => 'commercial', 'width' => 110],
                     ['field' => 'salePrice', 'group' => 'commercial', 'width' => 110],
@@ -312,8 +315,9 @@ final class DemoInstallCommand extends Command
                     ['field' => '@published', 'group' => 'system', 'width' => 130, 'renderer' => 'badge'],
                     ['field' => '@modificationDate', 'group' => 'system', 'width' => 140, 'renderer' => 'relative'],
                 ],
-                'defaultSort' => ['field' => 'sku', 'direction' => 'asc'],
-                'pageSize' => 50,
+                // catalog order: the laptops and their variants fill the first page
+                'defaultSort' => ['field' => '@id', 'direction' => 'asc'],
+                'pageSize' => 25,
             ],
             'filters' => [
                 ['field' => 'categories', 'widget' => 'relation', 'label' => 'Category'],
