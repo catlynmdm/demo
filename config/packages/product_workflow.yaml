@@ -31,6 +31,13 @@ catlyn:
                         label: 'Submit for review'
                         notes:
                             commentEnabled: true
+                            additionalFields:
+                                - name: assignee
+                                  fieldType: user
+                                  title: 'Assign to'
+                                  required: true
+                        assignmentNotification:
+                            assigneeField: assignee
                 approve:
                     from: in_review
                     to: approved
