@@ -7,7 +7,7 @@
 #
 # Environment:
 #   CATLYN_ADMIN_USER, CATLYN_ADMIN_PASSWORD   admin login to create (default: admin / catlyn-admin)
-#   CATLYN_HTTP_PORT                           port on 127.0.0.1 (default: 8090)
+#   CATLYN_HTTP_PORT                           port on 127.0.0.1 (default: 80)
 set -euo pipefail
 
 cd "$(dirname "$0")/.."
@@ -25,7 +25,9 @@ done
 
 admin_user=${CATLYN_ADMIN_USER:-admin}
 admin_password=${CATLYN_ADMIN_PASSWORD:-catlyn-admin}
-port=${CATLYN_HTTP_PORT:-8090}
+port=${CATLYN_HTTP_PORT:-80}
+host=localhost
+[ "$port" = 80 ] || host="localhost:$port"
 
 step() { printf '\n\033[1;34m==> %s\033[0m\n' "$*"; }
 
@@ -63,8 +65,8 @@ if [ "$demo" = 1 ] && [ "$fresh" = 1 ]; then
 fi
 
 step "Ready"
-echo "  Workspace:  http://localhost:$port/app"
-echo "  Admin UI:   http://localhost:$port/admin"
+echo "  Workspace:  http://$host/app"
+echo "  Admin UI:   http://$host/admin"
 [ "$fresh" = 1 ] && echo "  Sign in:    $admin_user / $admin_password"
 echo
 echo "  Stop with 'docker compose stop', start again with 'docker compose up -d'."
