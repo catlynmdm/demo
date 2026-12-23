@@ -17,10 +17,11 @@ ENV PHP_MEMORY_LIMIT=512M \
     LANG=C.UTF-8 \
     LC_ALL=C.UTF-8
 
-# PHP extensions (mlocati/docker-php-extension-installer resolves the system libraries)
+# PHP extensions (mlocati/docker-php-extension-installer resolves the system libraries).
+# redis is pinned: the installer cannot build phpredis 6.4.0 yet (it asks for phpser headers).
 COPY --from=mlocati/php-extension-installer:2 /usr/bin/install-php-extensions /usr/local/bin/
 RUN install-php-extensions \
-        amqp apcu bcmath exif gd imagick intl opcache pcntl pdo_mysql redis sockets zip \
+        amqp apcu bcmath exif gd imagick intl opcache pcntl pdo_mysql redis-6.3.0 sockets zip \
     && install-php-extensions @composer
 
 # Tools used for asset processing (thumbnails, PDF/video previews, image optimisation, metadata)
